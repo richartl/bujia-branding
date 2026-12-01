@@ -19,6 +19,8 @@ Para una creación nueva, aplica este orden de prioridad:
 
 En una edición manda el archivo exacto seleccionado, cualquiera que sea su procedencia. En una variante usa ese archivo, la maestra original y una referencia humana pertinente cuando estén disponibles. Así se conservan cambios de versiones previas sin encadenar generaciones que alejen el resultado de la identidad gráfica. La evidencia visual prevalece sobre su descripción y las referencias externas sirven únicamente como contexto.
 
+Para letreros y rotulación consulta las [referencias de señalética](references/signage/README.md).
+
 ## Fachada actual
 
 Para cualquier diseño de fachada, usa la [referencia fotográfica vigente](references/photography/facade/README.md) como fuente de su geometría, materiales, colores y rotulación. Las ilustraciones existentes pueden orientar el estilo. Cambia la referencia arquitectónica cuando lo indique el propietario.
