@@ -1,7 +1,7 @@
 # Buji-posada · Jirafa en semitono
 
 - Identificador y versión: `annual-posada-2026`, `1.9.0`.
-- Estado: `approved`.
+- Estado: `archived`.
 - Decisión (2026-12-01): El propietario seleccionó esta versión como flyer del evento.
 - Procedencia: `ai-generated`.
 - Archivo: [PNG](annual-posada-2026-v1.9.0-buji-halftone-giraffe.png), 1122 × 1402 px.
@@ -11,3 +11,5 @@
 - Cartel: Lux-Off, Cielo Drive, Malos Amigos, Orchard y una quinta banda por anunciar.
 - Habrá piñata. Puedes traer tu bebida de preferencia.
 - Instagram: `@bujiaprojectgarage`.
+
+- Sustituido en el catálogo público por la [versión con la cuenta oficial](annual-posada-2026-v1.9.1-buji-halftone-giraffe.md).

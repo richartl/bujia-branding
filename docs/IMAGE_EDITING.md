@@ -36,7 +36,7 @@ Si el encargo no indica destino, entrega una propuesta visual adaptable. Aplica 
 
 ## Logo, Instagram y silueta de stickers
 
-En cada sticker, usa el [logo ovalado maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md) en un lugar discreto que pertenezca a la escena, como un letrero, una etiqueta sobre un objeto o un parche. Si se coloca cerca del borde, únelo visual y físicamente al cuerpo de la ilustración. Incluye siempre `@bujiaprojectgarage`, escrito exactamente así, legible al tamaño previsto y dentro de la misma silueta.
+En cada sticker, usa el [logo ovalado maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md) en un lugar discreto que pertenezca a la escena, como un letrero, una etiqueta sobre un objeto o un parche. Si se coloca cerca del borde, únelo visual y físicamente al cuerpo de la ilustración. Incluye siempre `@bujiaprojectmusic`, escrito exactamente así, legible al tamaño previsto y dentro de la misma silueta.
 
 Usa una sola aparición del logo por sticker. Si el logo ya forma parte de un elemento de la escena, como la fachada, la ropa o una herramienta, ese logo cuenta como la marca del diseño.
 

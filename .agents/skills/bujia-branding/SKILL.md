@@ -17,6 +17,8 @@ Aplica la [regla de entrega de propuestas](../../../docs/IMAGE_EDITING.md#entreg
 
 Antes de preparar la imagen, aplica la [regla de destino del diseño](../../../docs/IMAGE_EDITING.md#destino-del-diseño).
 
+Usa `@bujiaprojectmusic` como cuenta oficial en las piezas del taller y sus fichas públicas. Comprueba que esté escrito exactamente así y que se lea al tamaño final.
+
 Para todo sticker aplica la regla de [logo e Instagram](../../../docs/IMAGE_EDITING.md#logo-instagram-y-silueta-de-stickers) y elige el [formato de corte](../../../docs/IMAGE_EDITING.md#formato-de-corte) siguiendo el pedido del propietario.
 
 Para cualquier diseño de fachada, consulta la [regla de fachada actual](../../../BRAND_GUIDELINES.md#fachada-actual).
