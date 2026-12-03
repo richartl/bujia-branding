@@ -25,6 +25,7 @@ CATEGORIES = {
     "signage": "Señalética",
     "packaging": "Empaque",
     "facade": "Fachada",
+    "banners": "Banners",
     "illustrations": "Ilustraciones",
     "logo": "Logos",
     "references": "Fotos y referencias",
@@ -39,6 +40,7 @@ GROUP_TITLES = {
     "dtf-shirt-chest": "Playera · solapa DTF",
     "dtf-shirt-back": "Playera · espalda DTF",
     "dtf-tote-facade": "Totebag · fachada DTF",
+    "bujia-banner-taller": "Banner del taller 80 × 180 cm",
 }
 # Early cream DTF links were shared with dots in the version number.
 SHARED_LINK_STEMS = {
@@ -185,8 +187,20 @@ def representative_key(item):
     return bool(item["thumbnail"]), tuple(int(part) for part in item["version"].split(".")), item["page"]
 
 
+def version_code(base, version, asset, shared):
+    bare = f"{base}-v{version}"
+    if not shared:
+        return bare
+    # Several compositions can share a version inside one family. The public
+    # code then keeps the filename descriptor so each file stays addressable.
+    stem = re.sub(r"-preview-\d+x\d+$", "", asset.stem)
+    if stem == bare or stem.startswith(bare + "-"):
+        return stem
+    raise ValueError(f"No hay descriptor único para {bare}: {asset.name}")
+
+
 def approved_items():
-    codes = set()
+    pending = []
     group_codes = {}
     for number, line in enumerate((ROOT / "CATALOG.md").read_text(encoding="utf-8").splitlines(), 1):
         if not line.startswith("| `"):
@@ -218,7 +232,13 @@ def approved_items():
         if group_codes.setdefault(base, group) != group:
             raise ValueError(f"Código base compartido por distintos recursos: {base}")
         item["baseCode"] = base
-        code = f'{base}-v{item["version"]}'
+        pending.append((group, item, asset, base))
+    shared = defaultdict(int)
+    for _, item, _, base in pending:
+        shared[(base, item["version"])] += 1
+    codes = set()
+    for group, item, asset, base in pending:
+        code = version_code(base, item["version"], asset, shared[(base, item["version"])] > 1)
         if code in codes:
             raise ValueError(f"Código de versión duplicado: {code}")
         codes.add(code)
