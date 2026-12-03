@@ -18,11 +18,16 @@ Para empezar, coloca tus imágenes en [inbox](inbox/) o adjúntalas al agente y 
 | [docs](docs/) | Procedimientos de incorporación, edición, revisión, recuperación e impresión. |
 | [prompts](prompts/) | Plantillas de trabajo para agentes. |
 | [templates](templates/) | Fichas de maestras, variantes y diseños. |
-| [.agents/skills](.agents/skills/) | Protocolo especializado portable. |
+| [.agents/skills](.agents/skills/) | Protocolo especializado portable: imagen y video. |
+| [video](video/) | Directrices, plantillas y flujo de videos cortos. Los clips viven en Drive. |
 
 Consulta el [catálogo](CATALOG.md), la [guía visual](BRAND_GUIDELINES.md) y el [historial documental](CHANGELOG.md). Los agentes comienzan por [AGENTS.md](AGENTS.md).
 
 Las referencias se agrupan por cultura punk, ilustración, serigrafía, fanzines, fotografía y tableros visuales. Los proyectos de diseño se agrupan por stickers, playeras, totebags, gorras, flyers, posters, señalética, empaque y redes sociales. La carpeta `references` dentro de la skill queda disponible para material complementario específico del protocolo. Las reglas vigentes se consultan en los documentos enlazados por la skill.
+
+## Videos
+
+Los clips y los videos terminados viven en el Drive de Ricardo, carpeta Bujia Video. Este repositorio guarda las reglas y las plantillas. El flujo está en [video/README.md](video/README.md) y la skill en [.agents/skills/bujia-video/SKILL.md](.agents/skills/bujia-video/SKILL.md).
 
 ## Catálogo visual
 

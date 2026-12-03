@@ -49,7 +49,7 @@ Si ya hay un `style_id` de Recraft registrado para las referencias del encargo, 
 - Fondo: `remove_background` o, según el encargo, `replace_background` y `generate_background`.
 - Ampliar: `crisp_upscale` para nitidez. Evita `creative_upscale` salvo petición expresa: puede inventar detalle y acentuar el aspecto de IA.
 - Vector: un modelo `_vector` cuando el destino pida SVG, o `vectorize_image` sobre un raster ya revisado. Compara el vector con la fuente; la conversión puede simplificar el trazo.
-- Consultas: `list_styles`, `list_basic_styles`, `get_style`, `suggest_model`. No uses `call_agent` para inventar un kit de marca: la identidad ya está en este repositorio. `image_to_video` solo si el propietario pide motion. No borres estilos con `delete_style` sin autorización.
+- Consultas: `list_styles`, `list_basic_styles`, `get_style`, `suggest_model`. No uses `call_agent` para inventar un kit de marca: la identidad ya está en este repositorio. `image_to_video` solo si el propietario pide motion de una imagen fija. Un video de redes a partir de clips sigue la [skill de video](../bujia-video/SKILL.md). No borres estilos con `delete_style` sin autorización.
 
 ### Lista de control del prompt
 

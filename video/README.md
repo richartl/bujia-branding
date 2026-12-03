@@ -1,0 +1,36 @@
+# Videos cortos
+
+Flujo para hacer un reel, un TikTok o un Short de Bujía a partir de clips grabados con el iPhone. Las reglas están en [DIRECTRICES.md](DIRECTRICES.md). Los agentes siguen la [skill de video](../.agents/skills/bujia-video/SKILL.md).
+
+Los clips y los videos terminados viven en el Google Drive de ricardo.pcan@gmail.com, en la carpeta Bujia Video. Este repositorio no los guarda.
+
+| Carpeta | Para qué |
+| --- | --- |
+| [Bujia Video](https://drive.google.com/drive/folders/1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe) | Raíz. Id `1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe`. |
+| [Entrada](https://drive.google.com/drive/folders/12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki) | Clips crudos. Id `12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki`. Ahí se sube, dentro de la carpeta del video. |
+| [Salida](https://drive.google.com/drive/folders/1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz) | Video terminado y ficha. Id `1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz`. |
+
+Cada video tiene su carpeta, con el mismo nombre en Entrada y en Salida: `AAAA-MM-DD - titulo-corto`. Ejemplo: `2026-12-05 - reseña-pedal-fuzz`. El agente la crea y manda el enlace.
+
+## Cómo se hace uno
+
+0. El agente comprueba que tiene conectado el Drive de ricardo.pcan@gmail.com, con permiso de buscar, crear carpetas, leer y subir. Si no está, le pide a Ricardo que lo conecte y se detiene. No usa otra cuenta.
+1. Ricardo dice que va a hacer un video. El agente le manda un guion corto, para leer en el celular, antes de grabar. Plantilla: [plantillas/guion.md](plantillas/guion.md). También lo guarda en Notion cuando ese conector está disponible.
+2. Ricardo graba con el iPhone y sube todos los clips a la carpeta de Entrada. Sirven todos, también las tomas malas. El montaje elige después.
+3. El agente ve los clips y propone la lista de cortes y la duración: 60 segundos, o hasta 3 minutos si el contenido lo pide. Lo dice antes de editar.
+4. El agente edita. Primero con el conector de OpusClip (recorte, subtítulos, vertical, muletillas y silencios, en lo que el plan permita). Si no alcanza, con ffmpeg en su máquina. El plan gratis de OpusClip, según Ricardo, da 60 créditos al mes, marca de agua y no incluye edición. Falta verificar si el conector pide plan Pro. Descript entra solo cuando Ricardo lo conecte.
+5. El agente manda una vista previa que se reproduce en el celular, con el texto de la publicación.
+6. Ricardo da el visto bueno sobre ese video. Entonces se publica. Instagram `@bujiaprojectmusic` se comparte solo a la Página de Facebook, así que no se publica otra vez en Facebook. TikTok va aparte. WhatsApp espera el mismo visto bueno.
+
+La ficha de cada video se llena con [plantillas/ficha-video.md](plantillas/ficha-video.md) y se guarda en la carpeta de Salida.
+
+## Qué hay en esta carpeta
+
+| Ruta | Uso |
+| --- | --- |
+| [DIRECTRICES.md](DIRECTRICES.md) | Estética, ritmo, Drive y publicación. |
+| [plantillas/guion.md](plantillas/guion.md) | Guion en blanco, para el celular. |
+| [plantillas/ficha-video.md](plantillas/ficha-video.md) | Ficha de un video. |
+| [activos](activos/) | Intro, cierre, stickers y texturas chicos, cuando existan. |
+
+Los activos gráficos grandes siguen en el catálogo y en las maestras. El logo de cierre es el [óvalo maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md).
