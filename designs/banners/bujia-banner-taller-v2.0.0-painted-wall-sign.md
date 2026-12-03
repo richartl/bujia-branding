@@ -1,0 +1,28 @@
+# Banner del taller · Rótulo pintado en muro
+
+- Identificador y versión: `bujia-banner-taller`, `2.0.0`.
+- Estado: `approved`.
+- Aprobación (2026-12-03): el propietario aprobó esta propuesta para el sitio de recursos y pidió archivarla en Drive y en el repositorio, ya no como `review`.
+- Procedencia: `hybrid`. Composición en código a partir de maestras humanas, con elementos de apoyo de tinta (garabatos y pinceladas) generados con Recraft y re-umbralizados a una tinta.
+- Categoría: `banners`.
+- Aplicación y destino: banner publicitario vertical permanente del taller, 80 × 180 cm. Sin fecha, evento ni hora. Incluye servicios (mantenimiento, ajuste/setup, custom, construcción de guitarras y bajos), WhatsApp 56 1862 2447, dirección Abasolo 105, Col. del Carmen, Texcoco, Edo. de Méx., `@bujiaprojectmusic` y el crédito «ilustración: @olafh_ace».
+- Archivo en el repositorio: [bujia-banner-taller-v2.0.0-painted-wall-sign-preview-800x1800.png](bujia-banner-taller-v2.0.0-painted-wall-sign-preview-800x1800.png), 800 × 1800 px (vista previa optimizada para el catálogo, paleta PNG de 8 bits).
+- Vista previa en Drive: [PNG 800 × 1800](https://drive.google.com/file/d/1dk0Ud9j5vmz4klZSB-WoMO-H7BYFpzrO/view?usp=drivesdk).
+- PNG completo (3200 × 7200 px, ≈101.6 dpi, archivo de trabajo): [Drive](https://drive.google.com/file/d/1D7ZBHVBkZww96XW7Zn_jy7jWam5aNnZx/view?usp=drivesdk).
+- PDF a tamaño real 80 × 180 cm: [Drive](https://drive.google.com/file/d/1ZcmdiNGQNL9DUXxd_on0y7Nf8eLaqC9U/view?usp=drivesdk).
+- Maestras y versiones exactas de origen (commit `7349dc4c749830236cf1fd1c91ec523953aebe06`):
+  - [Jirafa en el taller](../../drafts/scenes/giraffe-workshop-illustration-v1.0.0-sound-loud-set-proud.md), versión `1.0.0`, procedencia `human`, estado `approved`.
+  - [Logo ovalado principal](../../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md), versión `1.0.0`, procedencia `human`, estado `approved`.
+- Paleta: Paleta «Fachada» ([identity/colors.md](../../identity/colors.md)): `#EBF0DC` (muro, texto del guardapolvo), `#761317` (rótulos rojos, guardapolvo), `#252A38` (sombras, contornos), `#CC874E` (desconchados), `#D6C59F` (crédito). En esta versión v2 las grietas usaron un gris de trabajo `#8E8B7E` que no está en el registro; la v3 lo sustituye por `#72726F` y pinta el guardapolvo con `#36625D`.
+- Tipografías: Ultra, Shrikhand, Anton, Passion One Black, Courier Prime (Google Fonts, OFL).
+- Concepto: Rótulo pintado a mano en muro encalado (rotulación popular): «taller» en slab rojo con sombra, jirafa grande a sangre por la derecha, servicios con tipos mezclados e iconos, guardapolvo rojo con teléfono enorme en crema.
+- Crédito del ilustrador: «ilustración: @olafh_ace», según indicó el propietario. La ilustración lleva la firma «K. Ramírez» y el registro del repo deja el nombre del ilustrador por confirmar.
+
+## Producción
+
+- Derivados de exportación: el PNG completo y el PDF de 80 × 180 cm están en Drive, no en el repositorio (peso). El archivo del repo es solo la vista previa de 800 × 1800 px.
+- Dimensiones y resolución efectiva: banner 80 × 180 cm; el PNG completo es 3200 × 7200 px (40 px/cm ≈ 101.6 dpi). Prueba raster, no archivo de producción final.
+- Formato y transparencia: PNG RGB opaco (vista previa paletizada) y PDF raster a tamaño real.
+- Tintas y separaciones: no hay separaciones de serigrafía confirmadas. Esta es una prueba visual.
+- Soporte y especificaciones confirmadas: pendientes (sangrado, perfil de color, ojillos, material de la lona). El logo maestro mide 500 × 500 px; para impresión se recomienda un original vectorial o de mayor resolución.
+- Comprobaciones y datos pendientes: crédito del ilustrador; especificaciones de la imprenta.
