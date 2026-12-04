@@ -40,7 +40,7 @@ No pidas al modelo que invente tipografía. La rotulación confirmada y el logo 
 | Elegir modelo | `suggest_model` | Orienta, pero el encargo y el estilo mandan. Para SVG pide un modelo `_vector`. |
 | Subir un archivo local | `request_upload_url` | Paso previo cuando no hay URL pública. |
 | Kit de marca conversacional | `call_agent` | No lo uses para inventar identidad de Bujía. Si el agente de Recraft hace una pregunta, retransmite la respuesta del propietario; no decidas por él. |
-| Animar una imagen | `image_to_video` | Solo con petición expresa de motion. |
+| Animar una imagen | `image_to_video` | Solo con petición expresa de motion de una imagen fija. Un video de redes a partir de clips sigue la [skill de video](../../bujia-video/SKILL.md). |
 | Cuenta y planes | `get_user`, `select_workspace`, `subscription_plans` | Consulta de cuenta. El Design Agent de `call_agent` se cobra en la cuenta personal aunque haya un workspace activo. |
 | Borrar un estilo | `delete_style` | Irreversible. Requiere autorización expresa. |
 

@@ -1,6 +1,6 @@
 ---
 name: bujia-branding
-description: Aplica la identidad gráfica de Bujía Project Music al organizar imágenes maestras, generar o editar ilustraciones, cambiar colores, preparar variantes, diseñar stickers, flyers, posters, playeras, totebags, gorras, señalética y merchandising o adaptar recursos a serigrafía e impresión. Incluye el uso de Recraft y otros ayudantes para crear imágenes que conserven el lenguaje gráfico del taller y no parezcan generadas por IA.
+description: Aplica la identidad gráfica de Bujía Project Music al organizar imágenes maestras, generar o editar ilustraciones, cambiar colores, preparar variantes, diseñar stickers, flyers, posters, carruseles de Instagram, playeras, totebags, gorras, señalética y merchandising o adaptar recursos a serigrafía e impresión. Incluye el uso de Recraft y otros ayudantes para crear imágenes que conserven el lenguaje gráfico del taller y no parezcan generadas por IA.
 ---
 
 # Branding de Bujía
@@ -22,6 +22,10 @@ Usa `@bujiaprojectmusic` como cuenta oficial en las piezas del taller y sus fich
 Para todo sticker aplica la regla de [logo e Instagram](../../../docs/IMAGE_EDITING.md#logo-instagram-y-silueta-de-stickers) y elige el [formato de corte](../../../docs/IMAGE_EDITING.md#formato-de-corte) siguiendo el pedido del propietario.
 
 Para cualquier diseño de fachada, consulta la [regla de fachada actual](../../../BRAND_GUIDELINES.md#fachada-actual).
+
+## Carruseles
+
+Para un carrusel de Instagram sigue [references/carruseles.md](references/carruseles.md). Fotos reales, sin stickers ni jirafa salvo que Ricardo los pida, el chiste en la propia foto, y publicación solo con su visto bueno sobre la vista previa final.
 
 ## Ayudantes de generación e ilustración
 
@@ -49,7 +53,7 @@ Si ya hay un `style_id` de Recraft registrado para las referencias del encargo, 
 - Fondo: `remove_background` o, según el encargo, `replace_background` y `generate_background`.
 - Ampliar: `crisp_upscale` para nitidez. Evita `creative_upscale` salvo petición expresa: puede inventar detalle y acentuar el aspecto de IA.
 - Vector: un modelo `_vector` cuando el destino pida SVG, o `vectorize_image` sobre un raster ya revisado. Compara el vector con la fuente; la conversión puede simplificar el trazo.
-- Consultas: `list_styles`, `list_basic_styles`, `get_style`, `suggest_model`. No uses `call_agent` para inventar un kit de marca: la identidad ya está en este repositorio. `image_to_video` solo si el propietario pide motion. No borres estilos con `delete_style` sin autorización.
+- Consultas: `list_styles`, `list_basic_styles`, `get_style`, `suggest_model`. No uses `call_agent` para inventar un kit de marca: la identidad ya está en este repositorio. `image_to_video` solo si el propietario pide motion de una imagen fija. Un video de redes a partir de clips sigue la [skill de video](../bujia-video/SKILL.md). No borres estilos con `delete_style` sin autorización.
 
 ### Lista de control del prompt
 

@@ -1,5 +1,16 @@
 # Historial
 
+## Carruseles
+
+- Se registró el carrusel aprobado «Por qué traer tu instrumento a Bujía te hace más guapo/a» en [social/carruseles/2026-12-04-bujia-te-hace-mas-guapo](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/README.md). Sigue pendiente de publicar.
+- La skill de branding ahora tiene las reglas de carruseles de humor: fotos reales, sin stickers ni jirafa salvo pedido, y publicación en Instagram solo con el visto bueno de Ricardo.
+
+## Videos cortos
+
+- Se documentó la ingesta de clips en [video/INGESTA.md](video/INGESTA.md). Ricardo graba al álbum «Bujia», el iPhone sube a iCloud y el asistente copia a Entrada solo cuando él lo pide.
+- Se añadió la skill de video, las directrices y las plantillas para producir videos de redes a partir de clips de iPhone.
+- Las carpetas quedan fijas en el Drive de bujiaprojectmusic@gmail.com: Bujia Video, Entrada y Salida. El agente comprueba ese Drive antes de empezar y publica solo con el visto bueno de Ricardo.
+
 ## Ayudantes de generación
 
 - Se documentó en la skill el uso de Recraft, de la generación integrada y de Canva para crear o transformar ilustraciones sin abandonar el protocolo de referencias, versionamiento y aprobación.
