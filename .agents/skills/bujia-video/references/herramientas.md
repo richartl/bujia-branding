@@ -43,6 +43,16 @@ Cuando el archivo no quepa:
 
 Leer un clip pesado tiene el mismo techo. Lista la carpeta, lee los que sí quepan y, para el resto, pasa el enlace de Drive al conector de OpusClip. Si ese conector rechaza el archivo porque es privado, dilo y pídele a Ricardo una de estas dos cosas: acceso de lectura a **ese** archivo, o el camino de subida que el plan de OpusClip permita. No hagas pública la carpeta Bujia Video.
 
+## Álbum Bujia en iCloud
+
+Función: traer los clips nuevos del álbum de Fotos «Bujia» a Entrada cuando Ricardo lo pide. El orden está en [video/INGESTA.md](../../../../video/INGESTA.md).
+
+| Función | Dónde |
+| --- | --- |
+| Bajar solo ese álbum, lo nuevo, en calidad original | `icloudpd` en la computadora en la nube del asistente |
+
+No corre en el teléfono ni en la Mac. No bajes otros álbumes ni la fototeca. Contraseñas, códigos y rutas de la sesión no se escriben en el repositorio.
+
 ## OpusClip
 
 Función: recortar, quitar muletillas y silencios, reencuadrar a vertical, poner subtítulos, exportar y publicar en las cuentas que Ricardo tenga conectadas.

@@ -35,10 +35,10 @@ Pide de más solo las tomas que el montaje va a necesitar, más una de seguridad
 
 ## Cómo mandar el material
 
-El texto que le llega a Ricardo dice, con el enlace real de la carpeta:
+El texto que le llega a Ricardo sigue la [ingesta](../../../../video/INGESTA.md):
 
-1. Abre el enlace.
-2. En el celular, sube todos los videos de la toma, también los que salieron mal.
-3. Avisa en el chat cuando ya estén en la carpeta.
+1. Agrega todos los videos de la toma al álbum de Fotos «Bujia», también los que salieron mal. El iPhone los sube a iCloud.
+2. Cuando ya estén en el álbum, pide la ingesta. Por ejemplo: «sube los clips de Bujia, título: reseña pedal fuzz».
+3. El enlace de la carpeta de Entrada va en el mensaje para que los vea después.
 
-Todos los archivos de esa carpeta se pueden usar. El montaje descarta después.
+Todos los archivos de esa carpeta se pueden usar. El montaje descarta después, y solo cuando él lo pida.

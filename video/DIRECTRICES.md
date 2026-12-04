@@ -20,7 +20,7 @@ Dentro de Entrada va una carpeta por video. Dentro de Salida va otra con el mism
 
 Ejemplo: `2026-12-05 - reseña-pedal-fuzz`.
 
-El agente crea esa carpeta y le manda el enlace a Ricardo. Ricardo sube ahí todos los clips, también los que salieron mal. Todos los videos de la carpeta se pueden usar. Los clips pesados no entran al repositorio de GitHub. Aquí solo viven reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [activos](activos/).
+El agente crea esa carpeta y le manda el enlace a Ricardo. Ricardo agrega los clips al álbum de Fotos «Bujia»; el paso a Entrada está en [INGESTA.md](INGESTA.md). Todos los videos de la carpeta se pueden usar. Los clips pesados no entran al repositorio de GitHub. Aquí solo viven reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [activos](activos/).
 
 Antes de cualquier trabajo de video, el agente comprueba que tiene conectado el Drive de bujiaprojectmusic@gmail.com, con permiso de buscar, crear carpetas, leer y subir. Si no está, le pide a Ricardo que conecte esa cuenta y se detiene. El detalle está en la [skill](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music).
 

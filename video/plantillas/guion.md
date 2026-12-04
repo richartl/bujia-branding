@@ -8,7 +8,9 @@ Copia para llenar. Las instrucciones están en la [referencia de la skill](../..
 
 **Duración:** 60 s, o la que el agente elija (tope 3 min)
 
-**Carpeta para subir:** enlace de Entrada
+**Álbum:** Bujia
+
+**Carpeta de Entrada:** enlace, después de la ingesta
 
 ## Gancho (0–3 s)
 
@@ -37,6 +39,6 @@ Copia para llenar. Las instrucciones están en la [referencia de la skill](../..
 
 ## Cómo mandar el material
 
-1. Abre el enlace de la carpeta.
-2. En el celular, sube todos los videos de la toma, también los que salieron mal.
-3. Avisa en el chat cuando ya estén arriba.
+1. Agrega todos los videos de la toma al álbum de Fotos «Bujia», también los que salieron mal.
+2. Cuando el iPhone los haya subido a iCloud, pide: «sube los clips de Bujia, título: titulo-corto».
+3. Revisa el enlace de Entrada que te regrese el asistente.

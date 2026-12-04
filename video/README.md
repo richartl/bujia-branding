@@ -1,6 +1,6 @@
 # Videos cortos
 
-Flujo para hacer un reel, un TikTok o un Short de Bujía a partir de clips grabados con el iPhone. Las reglas están en [DIRECTRICES.md](DIRECTRICES.md). Los agentes siguen la [skill de video](../.agents/skills/bujia-video/SKILL.md).
+Flujo para hacer un reel, un TikTok o un Short de Bujía a partir de clips grabados con el iPhone. Las reglas están en [DIRECTRICES.md](DIRECTRICES.md). Los clips llegan según [INGESTA.md](INGESTA.md). Los agentes siguen la [skill de video](../.agents/skills/bujia-video/SKILL.md).
 
 Los clips y los videos terminados viven en el Google Drive de bujiaprojectmusic@gmail.com, en la carpeta Bujia Video. Este repositorio no los guarda.
 
@@ -16,7 +16,7 @@ Cada video tiene su carpeta, con el mismo nombre en Entrada y en Salida: `AAAA-M
 
 0. El agente comprueba que tiene conectado el Drive de bujiaprojectmusic@gmail.com (Bujia Project Music), con permiso de buscar, crear carpetas, leer y subir. Si no está, le pide a Ricardo que conecte esa cuenta y se detiene. No usa otra cuenta.
 1. Ricardo dice que va a hacer un video. El agente le manda un guion corto, para leer en el celular, antes de grabar. Plantilla: [plantillas/guion.md](plantillas/guion.md). También lo guarda en Notion cuando ese conector está disponible.
-2. Ricardo graba con el iPhone y sube todos los clips a la carpeta de Entrada. Sirven todos, también las tomas malas. El montaje elige después.
+2. Ricardo graba con el iPhone y agrega los clips al álbum de Fotos «Bujia». El iPhone los sube a iCloud. Cuando él lo pide, por chat o con el botón de Atajos, el agente los baja y los deja en Entrada. El orden está en [INGESTA.md](INGESTA.md). Sirven todos, también las tomas malas. El montaje espera otro pedido.
 3. El agente ve los clips y propone la lista de cortes y la duración: 60 segundos, o hasta 3 minutos si el contenido lo pide. Lo dice antes de editar.
 4. El agente edita. Primero con el conector de OpusClip (recorte, subtítulos, vertical, muletillas y silencios, en lo que el plan permita). Si no alcanza, con ffmpeg en su máquina. El plan gratis de OpusClip, según Ricardo, da 60 créditos al mes, marca de agua y no incluye edición. Falta verificar si el conector pide plan Pro. Descript entra solo cuando Ricardo lo conecte.
 5. El agente manda una vista previa que se reproduce en el celular, con el texto de la publicación.
@@ -29,6 +29,7 @@ La ficha de cada video se llena con [plantillas/ficha-video.md](plantillas/ficha
 | Ruta | Uso |
 | --- | --- |
 | [DIRECTRICES.md](DIRECTRICES.md) | Estética, ritmo, Drive y publicación. |
+| [INGESTA.md](INGESTA.md) | Orden para traer los clips del álbum «Bujia» a Entrada. |
 | [plantillas/guion.md](plantillas/guion.md) | Guion en blanco, para el celular. |
 | [plantillas/ficha-video.md](plantillas/ficha-video.md) | Ficha de un video. |
 | [activos](activos/) | Intro, cierre, stickers y texturas chicos, cuando existan. |

@@ -1,11 +1,11 @@
 ---
 name: bujia-video
-description: Produce videos cortos de redes de Bujía Project Music a partir de clips grabados con iPhone. Úsala cuando Ricardo diga que va a hacer un video, un reel, un TikTok o un Short, o cuando haya que escribir el guion, montar, subtitular o publicar ese video con la identidad del taller.
+description: Produce videos cortos de redes de Bujía Project Music a partir de clips grabados con iPhone. Úsala cuando Ricardo diga que va a hacer un video, un reel, un TikTok o un Short, cuando pida subir los clips del álbum Bujia, o cuando haya que escribir el guion, montar, subtitular o publicar ese video con la identidad del taller.
 ---
 
 # Video de Bujía
 
-Sigue la secuencia de [AGENTS.md](../../../AGENTS.md). Las reglas de estética, ritmo y publicación están en [video/DIRECTRICES.md](../../../video/DIRECTRICES.md). El flujo para una persona está en [video/README.md](../../../video/README.md). La identidad gráfica sigue la [guía visual](../../../BRAND_GUIDELINES.md): el video usa el taller que ya existe y no inventa otro.
+Sigue la secuencia de [AGENTS.md](../../../AGENTS.md). Las reglas de estética, ritmo y publicación están en [video/DIRECTRICES.md](../../../video/DIRECTRICES.md). El flujo para una persona está en [video/README.md](../../../video/README.md). Los clips llegan por el [manifiesto de ingesta](../../../video/INGESTA.md). La identidad gráfica sigue la [guía visual](../../../BRAND_GUIDELINES.md): el video usa el taller que ya existe y no inventa otro.
 
 Esta skill vale para cualquier agente: Grok Bot, Cursor, Claude Code y los demás. Las herramientas se nombran por función. La equivalencia con un conector concreto está en [references/herramientas.md](references/herramientas.md). Revisa el esquema vigente de cada herramienta antes de llamarla.
 
@@ -33,7 +33,7 @@ Cada vez que Ricardo diga que va a hacer un video, entrega el guion **antes** de
 Hay seis puntos de control. No te saltes uno ni publiques en medio del montaje.
 
 1. **Guion.** Escríbelo con la [plantilla](references/guion.md), créalo para leerse en el celular y guárdalo en Notion si ese conector está disponible. Crea la carpeta del video dentro de Entrada y mándale a Ricardo el guion, el enlace de Notion y el enlace de la carpeta.
-2. **Grabación.** Ricardo graba con el iPhone y sube los clips a esa carpeta. Todos los videos de la carpeta se pueden usar.
+2. **Grabación e ingesta.** Ricardo graba con el iPhone y agrega los clips al álbum de Fotos «Bujia». El iPhone los sube a iCloud. Cuando él lo pide, sigue el [manifiesto de ingesta](../../../video/INGESTA.md) y déjalos en la carpeta de Entrada. Todos los videos de esa carpeta se pueden usar. La lista de cortes espera otro pedido.
 3. **Propuesta de montaje.** Lee los clips y entrégale la lista de cortes, la duración elegida y lo que vas a dejar fuera. Si el material no alcanza para el guion, dilo ahí.
 4. **Edición.** Monta con el conector de OpusClip en lo que el plan permita. Si no alcanza, sigue con ffmpeg en la máquina del agente. Reglas en [references/edicion.md](references/edicion.md).
 5. **Vista previa.** Mándale un enlace que se reproduzca en el celular, la duración real y el texto de la publicación. Una pregunta basta: si lo publicas así.
@@ -49,7 +49,7 @@ El guion cabe en una pantalla de celular. Lleva:
 - De 3 a 5 beats. Quédate en ese rango, salvo que Ricardo pida otra estructura.
 - Cierre con una llamada a la acción.
 - Tomas numeradas. Cada toma dice ángulo, distancia, movimiento e iluminación, y qué se dice o qué se muestra.
-- Cómo subir el material, con el enlace de la carpeta ya creada.
+- Cómo mandar el material: agregarlo al álbum «Bujia» y pedir la ingesta. El enlace de Entrada va en el mensaje para que vea la carpeta después.
 
 Habla en español de México, de tú, como en el taller. El texto del guion que él va a decir en cámara puede llevar la puntuación normal. El texto de la publicación sigue la regla de redes, más abajo.
 

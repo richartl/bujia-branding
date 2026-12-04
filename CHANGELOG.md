@@ -2,6 +2,7 @@
 
 ## Videos cortos
 
+- Se documentó la ingesta de clips en [video/INGESTA.md](video/INGESTA.md). Ricardo graba al álbum «Bujia», el iPhone sube a iCloud y el asistente copia a Entrada solo cuando él lo pide.
 - Se añadió la skill de video, las directrices y las plantillas para producir videos de redes a partir de clips de iPhone.
 - Las carpetas quedan fijas en el Drive de bujiaprojectmusic@gmail.com: Bujia Video, Entrada y Salida. El agente comprueba ese Drive antes de empezar y publica solo con el visto bueno de Ricardo.
 
