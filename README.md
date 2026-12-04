@@ -20,10 +20,15 @@ Para empezar, coloca tus imágenes en [inbox](inbox/) o adjúntalas al agente y 
 | [templates](templates/) | Fichas de maestras, variantes y diseños. |
 | [.agents/skills](.agents/skills/) | Protocolo especializado portable: imagen y video. |
 | [video](video/) | Directrices, plantillas y flujo de videos cortos. Los clips viven en Drive. |
+| [social](social/) | Carruseles y piezas de redes. La copia de trabajo también está en Drive. |
 
 Consulta el [catálogo](CATALOG.md), la [guía visual](BRAND_GUIDELINES.md) y el [historial documental](CHANGELOG.md). Los agentes comienzan por [AGENTS.md](AGENTS.md).
 
 Las referencias se agrupan por cultura punk, ilustración, serigrafía, fanzines, fotografía y tableros visuales. Los proyectos de diseño se agrupan por stickers, playeras, totebags, gorras, flyers, posters, señalética, empaque y redes sociales. La carpeta `references` dentro de la skill queda disponible para material complementario específico del protocolo. Las reglas vigentes se consultan en los documentos enlazados por la skill.
+
+## Carruseles
+
+Los carruseles aprobados viven en [social/carruseles](social/carruseles/). Las reglas para armar uno nuevo están en la [skill de branding](.agents/skills/bujia-branding/references/carruseles.md). Se publican en Instagram solo con el visto bueno de Ricardo.
 
 ## Videos
 

@@ -196,6 +196,15 @@
 | Identificador | Nombre | Categoría | Procedencia | Versión | Vista previa | Archivo | Estado | Maestra relacionada | Descripción |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
+## Redes sociales
+
+| Identificador | Nombre | Categoría | Procedencia | Versión | Vista previa | Archivo | Estado | Maestra relacionada | Descripción |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `bujia-te-hace-mas-guapo-slide-1` | [Slide 1 · Por qué traer tu instrumento a Bujía te hace más guapo/a](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-1.md) | `social-media` | `hybrid` | `1.0.0` | <img src="social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-1.jpg" alt="Portada del carrusel te hace más guapo" width="110"> | [JPEG](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-1.jpg) | `approved` | [Logo ovalado](masters/logo/bujia-oval-logo-v1.0.0-red-cream.md) | Portada 1080 × 1350 del carrusel de humor. Aprobado el 2026-12-04, pendiente de publicar. |
+| `bujia-te-hace-mas-guapo-slide-2` | [Slide 2 · Dedos manicurados y cero zumbido](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-2.md) | `social-media` | `hybrid` | `1.0.0` | <img src="social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-2.jpg" alt="Slide de dedos manicurados y cero zumbido" width="110"> | [JPEG](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-2.jpg) | `approved` | [Logo ovalado](masters/logo/bujia-oval-logo-v1.0.0-red-cream.md) | Dos paneles: acción bajita y gente que te ve a ti, no al ruido. |
+| `bujia-te-hace-mas-guapo-slide-3` | [Slide 3 · Aura restaurada y bajo sin refri](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-3.md) | `social-media` | `hybrid` | `1.0.0` | <img src="social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-3.jpg" alt="Slide de aura restaurada y bajo sin zumbido" width="110"> | [JPEG](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-3.jpg) | `approved` | [Logo ovalado](masters/logo/bujia-oval-logo-v1.0.0-red-cream.md) | Opción A: diva con lentes y hombre gritando con el rótulo BZZZZ!. |
+| `bujia-te-hace-mas-guapo-slide-4` | [Slide 4 · Que suene chingón](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-4.md) | `social-media` | `hybrid` | `1.0.0` | <img src="social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-4.jpg" alt="Cierre del carrusel con el equipo del taller" width="110"> | [JPEG](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/slide-4.jpg) | `approved` | [Logo ovalado](masters/logo/bujia-oval-logo-v1.0.0-red-cream.md) | Cierre con el equipo en Texcoco, WhatsApp, dirección y @bujiaprojectmusic. |
+
 ## Video
 
 Los clips y los videos terminados no se catalogan aquí. Viven en el Drive de bujiaprojectmusic@gmail.com, en la carpeta Bujia Video. El flujo está en [video/README.md](video/README.md).

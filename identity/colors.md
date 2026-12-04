@@ -37,3 +37,15 @@ Paleta de la [foto original de la fachada actual](../references/photography/faca
 | Arena | `#D6C59F` | Banqueta | 1090, 3562 |
 
 Los tonos reflejan la luz y la exposición de la foto. Usa esta paleta para representar los materiales de la fachada y consulta el [logo maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md) cuando reproduzcas el logo como elemento gráfico independiente.
+
+## Carrusel te hace más guapo
+
+Paleta que Ricardo fijó el 2026-12-04 para los carruseles de humor, versión `1.0.0` de [esa pieza](../social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/README.md). El verde jade es el mismo de la paleta «Jirafa en el taller». El logo ovalado conserva los colores de su archivo maestro y no se sustituye por estos HEX.
+
+| Color | HEX | Uso en el carrusel |
+| --- | --- | --- |
+| Negro | `#000000` | Fondo |
+| Coral | `#F85050` | Marco de un panel |
+| Verde jade | `#48C283` | Marco del otro panel |
+| Amarillo | `#F8C418` | Borde exterior, textos destacados y franja del cierre |
+| Crema | `#FFF2D5` | Texto principal |
