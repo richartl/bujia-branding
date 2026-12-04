@@ -16,7 +16,7 @@
 
 Para generar o transformar ilustraciones, el agente prefiere Recraft cuando el conector MCP `user-Recraft` está disponible, y puede apoyarse en la generación de imagen integrada o en Canva (`user-Canva`) según la [sección de ayudantes](../.agents/skills/bujia-branding/SKILL.md#ayudantes-de-generación-e-ilustración). No debe gastar créditos de Recraft para probar el conector.
 
-Para un video corto de redes, el agente sigue la [skill de video](../.agents/skills/bujia-video/SKILL.md). El primer paso comprueba el Drive de ricardo.pcan@gmail.com. El recorrido está en [video/README.md](../video/README.md).
+Para un video corto de redes, el agente sigue la [skill de video](../.agents/skills/bujia-video/SKILL.md). El primer paso comprueba el Drive de bujiaprojectmusic@gmail.com. El recorrido está en [video/README.md](../video/README.md).
 
 Si la skill no se activa automáticamente, pide que abra su [SKILL.md](../.agents/skills/bujia-branding/SKILL.md) y siga los documentos enlazados. GitHub conserva el historial, pero el acceso a texto del repositorio puede no incluir acceso visual a binarios ni transferencia a una herramienta gráfica. Adjunta la fuente exacta si el agente no puede verla. Si el agente carece de edición o generación, puede ayudar con el catálogo, la ficha o el pedido para una sesión que sí disponga de esas funciones. La edición generativa puede alterar zonas ajenas al cambio, por lo que requiere comparación con el original. La skill por sí sola no garantiza fidelidad exacta.
 

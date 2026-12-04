@@ -6,13 +6,13 @@ Bujía es un taller de guitarras y bajos en Texcoco. El video se ve grabado ahí
 
 ## Drive
 
-Cuenta de Google Drive: **ricardo.pcan@gmail.com**. No se usa otra.
+Cuenta de Google Drive: **bujiaprojectmusic@gmail.com** (Bujia Project Music). No se usa otra. Antes de hacer un video, conecta esa cuenta.
 
 | Carpeta | Id | Enlace |
 | --- | --- | --- |
-| Bujia Video (raíz) | `1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe` | [Abrir](https://drive.google.com/drive/folders/1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe) |
-| Entrada (clips crudos) | `12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki` | [Abrir](https://drive.google.com/drive/folders/12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki) |
-| Salida (videos terminados y fichas) | `1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz` | [Abrir](https://drive.google.com/drive/folders/1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz) |
+| Bujia Video (raíz) | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` | [Abrir](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0) |
+| Entrada (clips crudos) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | [Abrir](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) |
+| Salida (videos terminados y fichas) | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` | [Abrir](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h) |
 
 Dentro de Entrada va una carpeta por video. Dentro de Salida va otra con el mismo nombre:
 
@@ -22,7 +22,7 @@ Ejemplo: `2026-12-05 - reseña-pedal-fuzz`.
 
 El agente crea esa carpeta y le manda el enlace a Ricardo. Ricardo sube ahí todos los clips, también los que salieron mal. Todos los videos de la carpeta se pueden usar. Los clips pesados no entran al repositorio de GitHub. Aquí solo viven reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [activos](activos/).
 
-Antes de cualquier trabajo de video, el agente comprueba que tiene conectado este Drive con permiso de buscar, crear carpetas, leer y subir. Si no está, le pide a Ricardo que lo conecte y se detiene. El detalle está en la [skill](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-ricardo).
+Antes de cualquier trabajo de video, el agente comprueba que tiene conectado el Drive de bujiaprojectmusic@gmail.com, con permiso de buscar, crear carpetas, leer y subir. Si no está, le pide a Ricardo que conecte esa cuenta y se detiene. El detalle está en la [skill](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music).
 
 ## Antes de grabar
 

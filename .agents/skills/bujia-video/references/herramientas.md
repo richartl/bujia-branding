@@ -6,19 +6,19 @@ No llames a un conector para probarlo ni gastes créditos sin un video concreto.
 
 ## Google Drive
 
-Cuenta fija: **ricardo.pcan@gmail.com**. Es la única cuenta para este flujo.
+Cuenta fija: **bujiaprojectmusic@gmail.com** (Bujia Project Music). Es la única cuenta para este flujo. Si la sesión no la tiene conectada, pídele a Ricardo que la conecte y detente el trabajo de video.
 
 | Pieza | Nombre | Id |
 | --- | --- | --- |
-| Raíz | Bujia Video | `1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe` |
-| Clips crudos | Entrada | `12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki` |
-| Terminados y fichas | Salida | `1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz` |
+| Raíz | Bujia Video | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` |
+| Clips crudos | Entrada | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` |
+| Terminados y fichas | Salida | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` |
 
-Enlaces: [raíz](https://drive.google.com/drive/folders/1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe), [Entrada](https://drive.google.com/drive/folders/12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki), [Salida](https://drive.google.com/drive/folders/1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz).
+Enlaces: [raíz](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0), [Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ), [Salida](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h).
 
 La carpeta de cada video se crea **dentro** de Entrada y, al cerrar, con el mismo nombre dentro de Salida: `AAAA-MM-DD - titulo-corto`. Esas dos carpetas padre ya existen. No crees otra raíz ni otra Entrada.
 
-| Función | En el conector de ricardo.pcan@gmail.com |
+| Función | En el conector de bujiaprojectmusic@gmail.com |
 | --- | --- |
 | Buscar | `search` o `search_files` |
 | Listar una carpeta | `list_folder` con el id de arriba |
@@ -29,7 +29,7 @@ La carpeta de cada video se crea **dentro** de Entrada y, al cerrar, con el mism
 
 El paso 0 lista `Bujia Video` y confirma Entrada y Salida. Con eso basta para saber que la cuenta responde. No crees una carpeta de prueba.
 
-Hay otro conector de Drive en algunas sesiones, sin esta cuenta. No lo uses para Bujía Video.
+Si la sesión tiene otro conector de Drive, no lo uses para Bujía Video. La cuenta tiene que ser bujiaprojectmusic@gmail.com.
 
 ### Tamaño
 

@@ -27,7 +27,7 @@ Las referencias se agrupan por cultura punk, ilustración, serigrafía, fanzines
 
 ## Videos
 
-Los clips y los videos terminados viven en el Drive de Ricardo, carpeta Bujia Video. Este repositorio guarda las reglas y las plantillas. El flujo está en [video/README.md](video/README.md) y la skill en [.agents/skills/bujia-video/SKILL.md](.agents/skills/bujia-video/SKILL.md).
+Los clips y los videos terminados viven en el Drive de bujiaprojectmusic@gmail.com, carpeta Bujia Video. Este repositorio guarda las reglas y las plantillas. El flujo está en [video/README.md](video/README.md) y la skill en [.agents/skills/bujia-video/SKILL.md](.agents/skills/bujia-video/SKILL.md).
 
 ## Catálogo visual
 

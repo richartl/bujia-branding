@@ -11,16 +11,16 @@ Esta skill vale para cualquier agente: Grok Bot, Cursor, Claude Code y los demá
 
 El propietario decide qué se publica. Afirma únicamente lo que ejecutaste y verificaste.
 
-## Paso 0. Drive de Ricardo
+## Paso 0. Drive de Bujía Project Music
 
-Antes de escribir el guion, crear carpetas, leer clips o editar, comprueba el conector de Google Drive de **ricardo.pcan@gmail.com**.
+Antes de escribir el guion, crear carpetas, leer clips o editar, comprueba el conector de Google Drive de **bujiaprojectmusic@gmail.com**, la cuenta Bujia Project Music. Pídele a Ricardo que conecte esa cuenta si la sesión todavía no la tiene.
 
 1. Usa el conector de esa cuenta. Tiene que poder buscar, crear carpetas, leer archivos y subir archivos.
-2. Lista la carpeta raíz `Bujia Video`, id `1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe`. Confirma que adentro están `Entrada` (`12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki`) y `Salida` (`1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz`).
+2. Lista la carpeta raíz `Bujia Video`, id `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0`. Confirma que adentro están `Entrada` (`1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ`) y `Salida` (`15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h`).
 
-Si el conector no está, la cuenta es otra, el listado falla o faltan esas funciones, pídele a Ricardo que conecte el Google Drive de ricardo.pcan@gmail.com con la herramienta de conectores de su plataforma. Dile que hace falta buscar, crear carpetas, leer y subir. Detente hasta que lo haga. No uses otra cuenta, no crees carpetas en otro Drive y no sustituyas esa carpeta por correo, chat u otra ruta.
+Si el conector no está, la cuenta es otra, el listado falla o faltan esas funciones, pídele a Ricardo que conecte el Google Drive de bujiaprojectmusic@gmail.com con la herramienta de conectores de su plataforma. Dile que hace falta buscar, crear carpetas, leer y subir. Detente hasta que lo haga. No uses otra cuenta, no crees carpetas en otro Drive y no sustituyas esa carpeta por correo, chat u otra ruta.
 
-Si el agente no tiene conectores, como un agente que solo edita código, dilo en una frase: falta el Drive de ricardo.pcan@gmail.com. Entrega el guion si ya lo pidió y pide los clips por el medio que él elija. No finjas que creaste la carpeta.
+Si el agente no tiene conectores, como un agente que solo edita código, dilo en una frase: falta el Drive de bujiaprojectmusic@gmail.com. Entrega el guion si ya lo pidió y pide los clips por el medio que él elija. No finjas que creaste la carpeta.
 
 El detalle de carpetas, ids y límites de tamaño está en [references/herramientas.md](references/herramientas.md#google-drive).
 
@@ -57,13 +57,13 @@ Si falta el tema o el dato que el video tiene que decir, pregunta solo eso, en u
 
 ## Carpetas
 
-Cuenta: ricardo.pcan@gmail.com.
+Cuenta: bujiaprojectmusic@gmail.com.
 
 | Carpeta | Id | Uso |
 | --- | --- | --- |
-| [Bujia Video](https://drive.google.com/drive/folders/1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe) | `1GOeOudn_HfXr6JDiLERkjHi1oqG8J6xe` | Raíz. Ya existe. No crees otra. |
-| [Entrada](https://drive.google.com/drive/folders/12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki) | `12purmVl3HnbKXTZ7YLaUZsLwrlMai_Ki` | Clips crudos. |
-| [Salida](https://drive.google.com/drive/folders/1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz) | `1Ow34-GYUQm2VkYQJ3dyLRPcJyU6SuuIz` | Video terminado y ficha. |
+| [Bujia Video](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0) | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` | Raíz. Ya existe. No crees otra. |
+| [Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | Clips crudos. |
+| [Salida](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h) | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` | Video terminado y ficha. |
 
 Dentro de Entrada, y con el mismo nombre dentro de Salida, crea una carpeta por video:
 

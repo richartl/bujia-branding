@@ -3,7 +3,7 @@
 ## Videos cortos
 
 - Se añadió la skill de video, las directrices y las plantillas para producir videos de redes a partir de clips de iPhone.
-- Las carpetas quedan fijas en el Drive de ricardo.pcan@gmail.com: Bujia Video, Entrada y Salida. El agente comprueba ese Drive antes de empezar y publica solo con el visto bueno de Ricardo.
+- Las carpetas quedan fijas en el Drive de bujiaprojectmusic@gmail.com: Bujia Video, Entrada y Salida. El agente comprueba ese Drive antes de empezar y publica solo con el visto bueno de Ricardo.
 
 ## Ayudantes de generación
 
