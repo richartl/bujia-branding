@@ -32,6 +32,10 @@ Las referencias se agrupan por cultura punk, ilustración, serigrafía, fanzines
 
 Los carruseles aprobados viven en [social/carruseles](social/carruseles/). Las reglas para armar uno nuevo están en la [skill de branding](.agents/skills/bujia-branding/references/carruseles.md). Se publican en Instagram solo con el visto bueno de Ricardo.
 
+## Historias de venta
+
+La plantilla de una historia de Instagram (1080 × 1920) para un artículo en venta está en [social/plantillas/story-venta](social/plantillas/story-venta/README.md). La variante por defecto es la punk, la del bajo Ibanez. Se publica solo con el visto bueno de Ricardo.
+
 ## Recursos en Drive
 
 Fotos, videos, ilustraciones, referencias y piezas terminadas viven en el Drive de bujiaprojectmusic@gmail.com. Aquí están las [convenciones](recursos/CONVENCIONES.md), el [catálogo](recursos/catalogo.jsonl) y los [ids de carpeta](recursos/folder_ids.json). Esos binarios no se agregan al repositorio. Antes de elegir material, un agente lee las convenciones.

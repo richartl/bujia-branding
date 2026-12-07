@@ -1,0 +1,21 @@
+# Historia del bajo Ibanez. Ricardo eligió la variante punk.
+# Las rutas son relativas a este archivo.
+variante: punk
+gancho: "En venta"
+titulo: "Bajo ibanez 5 cuerdas"
+especificaciones: "Activo  ·  negro mate  ·  seminuevo"
+precio: "Precio con el dueño"
+nota: |
+  Lo vende nuestro amigo gustavo
+  lo checamos en el taller y se va con su servicio
+texto_enlace: "Toda la info está en el link"
+whatsapp: "56 1862 2447"
+# No se dibuja: en Instagram se pega como sticker.
+# El script original no guardó la URL del anuncio. El ejemplo usa la cuenta
+# del taller para poder correr. En una pieza nueva va el enlace real.
+link: "https://www.instagram.com/bujiaprojectmusic/"
+foto_principal: {ruta: fotos/principal.webp, enfoque: [0.50, 0.50]}
+foto_detalle: {ruta: fotos/detalle.webp, enfoque: [0.50, 0.48]}
+# La historia aprobada usó otra toma del taller para el fondo. Esa foto no
+# quedó con el ejemplo, así que aquí se reutiliza la principal, oscurecida.
+foto_fondo: {ruta: fotos/principal.webp, enfoque: [0.12, 0.40]}
