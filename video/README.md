@@ -32,6 +32,7 @@ La ficha de cada video se llena con [plantillas/ficha-video.md](plantillas/ficha
 | [INGESTA.md](INGESTA.md) | Orden para traer los clips del álbum «Bujia» a Entrada. |
 | [plantillas/guion.md](plantillas/guion.md) | Guion en blanco, para el celular. |
 | [plantillas/ficha-video.md](plantillas/ficha-video.md) | Ficha de un video. |
+| [herramientas](herramientas/README.md) | Script `bujia_video.py` para analizar clips, proponer cortes y armar el video con ffmpeg. |
 | [activos](activos/) | Intro, cierre, stickers y texturas chicos, cuando existan. |
 
 Los activos gráficos grandes siguen en el catálogo y en las maestras. El logo de cierre es el [óvalo maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md).

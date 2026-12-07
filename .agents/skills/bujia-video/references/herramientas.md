@@ -121,6 +121,8 @@ Llama `opusclip_get_usage` antes de `opusclip_submit_project` y dile a Ricardo l
 
 Úsalos cuando el conector de OpusClip no esté, el plan no edite, el archivo lleve marca de agua que Ricardo no quiera, o haya que armar varios clips en uno solo antes de enviarlo.
 
+Se prefiere [`video/herramientas/bujia_video.py`](../../../../video/herramientas/README.md): analiza los clips, propone la lista de cortes y arma el video con el cierre del logo, con la lista de cortes como autoridad. Los comandos sueltos de abajo quedan como referencia para casos que la herramienta no cubre.
+
 Comprueba que `ffmpeg` y `ffprobe` están instalados. Si no están, dilo y entrega la lista de cortes. No inventes un export.
 
 Datos de un clip:
