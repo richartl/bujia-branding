@@ -14,7 +14,7 @@ Cada video tiene su carpeta, con el mismo nombre en Entrada y en Salida: `AAAA-M
 
 ## Cómo se hace uno
 
-0. El agente comprueba que tiene conectado el Drive de bujiaprojectmusic@gmail.com (Bujia Project Music), con permiso de buscar, crear carpetas, leer y subir. Si no está, le pide a Ricardo que conecte esa cuenta y se detiene. No usa otra cuenta.
+0. El agente comprueba que su conector de Drive abre Entrada y Salida por id, que son de bujiaprojectmusic@gmail.com (Bujia Project Music), y que puede buscar, crear carpetas, leer y subir. Sirve esa cuenta o una con las carpetas compartidas. Si no llega, le pide a Ricardo que comparta la carpeta o conecte esa cuenta y se detiene. No usa carpetas de otro Drive.
 1. Ricardo dice que va a hacer un video. El agente le manda un guion corto, para leer en el celular, antes de grabar. Plantilla: [plantillas/guion.md](plantillas/guion.md). También lo guarda en Notion cuando ese conector está disponible.
 2. Ricardo graba con el iPhone y agrega los clips al álbum de Fotos «Bujia». El iPhone los sube a iCloud. Cuando él lo pide, por chat o con el botón de Atajos, el agente los baja y los deja en Entrada. El orden está en [INGESTA.md](INGESTA.md). Sirven todos, también las tomas malas. El montaje espera otro pedido.
 3. El agente ve los clips y propone la lista de cortes y la duración: 60 segundos, o hasta 3 minutos si el contenido lo pide. Lo dice antes de editar.

@@ -8,6 +8,7 @@
 ## Videos cortos
 
 - Se documentó la ingesta de clips en [video/INGESTA.md](video/INGESTA.md). Ricardo graba al álbum «Bujia», el iPhone sube a iCloud y el asistente copia a Entrada solo cuando él lo pide.
+- El paso 0 de video ahora comprueba las carpetas por id y por dueño, no por cuenta conectada: sirve el Drive del taller o una cuenta con Entrada y Salida compartidas. Entrada se llama hoy `00 Entrada`.
 - Se añadió la skill de video, las directrices y las plantillas para producir videos de redes a partir de clips de iPhone.
 - Se añadió [video/herramientas](video/herramientas/README.md): un script de línea de comandos que analiza los clips, propone una lista de cortes y arma el video vertical con el cierre del logo. La lista de cortes manda.
 - Las carpetas quedan fijas en el Drive de bujiaprojectmusic@gmail.com: Bujia Video, Entrada y Salida. El agente comprueba ese Drive antes de empezar y publica solo con el visto bueno de Ricardo.

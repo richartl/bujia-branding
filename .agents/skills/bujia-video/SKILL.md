@@ -13,14 +13,15 @@ El propietario decide qué se publica. Afirma únicamente lo que ejecutaste y ve
 
 ## Paso 0. Drive de Bujía Project Music
 
-Antes de escribir el guion, crear carpetas, leer clips o editar, comprueba el conector de Google Drive de **bujiaprojectmusic@gmail.com**, la cuenta Bujia Project Music. Pídele a Ricardo que conecte esa cuenta si la sesión todavía no la tiene.
+El material vive en el Drive de **bujiaprojectmusic@gmail.com**, la cuenta Bujia Project Music. Antes de escribir el guion, crear carpetas, leer clips o editar, comprueba que tu conector de Google Drive llega a esas carpetas. La comprobación es por carpeta, no por cuenta: sirve el conector de la cuenta del taller y también el de una cuenta con la que Ricardo haya compartido las carpetas, como su cuenta personal.
 
-1. Usa el conector de esa cuenta. Tiene que poder buscar, crear carpetas, leer archivos y subir archivos.
-2. Lista la carpeta raíz `Bujia Video`, id `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0`. Confirma que adentro están `Entrada` (`1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ`) y `Salida` (`15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h`).
+1. El conector tiene que poder buscar, crear carpetas, leer archivos y subir archivos.
+2. Abre por id `Entrada` (`1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ`) y `Salida` (`15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h`). El id manda: el nombre puede cambiar (hoy Entrada se llama `00 Entrada`).
+3. Confirma en los datos de cada carpeta que el dueño es bujiaprojectmusic@gmail.com.
 
-Si el conector no está, la cuenta es otra, el listado falla o faltan esas funciones, pídele a Ricardo que conecte el Google Drive de bujiaprojectmusic@gmail.com con la herramienta de conectores de su plataforma. Dile que hace falta buscar, crear carpetas, leer y subir. Detente hasta que lo haga. No uses otra cuenta, no crees carpetas en otro Drive y no sustituyas esa carpeta por correo, chat u otra ruta.
+Si el conector no está, alguna de las dos carpetas no abre, el dueño es otro o faltan esas funciones, dile a Ricardo cuál carpeta falta y pídele una de dos cosas: compartirla como editor con la cuenta que tiene conectada, o conectar el Drive de bujiaprojectmusic@gmail.com. Dile que hace falta buscar, crear carpetas, leer y subir. Detente hasta que lo haga. No crees carpetas en otro Drive, no busques una carpeta con nombre parecido y no sustituyas esa carpeta por correo, chat u otra ruta.
 
-Si el agente no tiene conectores, como un agente que solo edita código, dilo en una frase: falta el Drive de bujiaprojectmusic@gmail.com. Entrega el guion si ya lo pidió y pide los clips por el medio que él elija. No finjas que creaste la carpeta.
+Si el agente no tiene conectores, como un agente que solo edita código, dilo en una frase: falta acceso a las carpetas de video en Drive. Entrega el guion si ya lo pidió y pide los clips por el medio que él elija. No finjas que creaste la carpeta.
 
 El detalle de carpetas, ids y límites de tamaño está en [references/herramientas.md](references/herramientas.md#google-drive).
 
@@ -57,12 +58,12 @@ Si falta el tema o el dato que el video tiene que decir, pregunta solo eso, en u
 
 ## Carpetas
 
-Cuenta: bujiaprojectmusic@gmail.com.
+Dueño: bujiaprojectmusic@gmail.com. Se llega con esa cuenta o con una que tenga las carpetas compartidas.
 
 | Carpeta | Id | Uso |
 | --- | --- | --- |
 | [Bujia Video](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0) | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` | Raíz. Ya existe. No crees otra. |
-| [Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | Clips crudos. |
+| [Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | Clips crudos. Hoy se llama `00 Entrada`. |
 | [Salida](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h) | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` | Video terminado y ficha. |
 
 Dentro de Entrada, y con el mismo nombre dentro de Salida, crea una carpeta por video:

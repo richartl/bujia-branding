@@ -6,19 +6,19 @@ No llames a un conector para probarlo ni gastes créditos sin un video concreto.
 
 ## Google Drive
 
-Cuenta fija: **bujiaprojectmusic@gmail.com** (Bujia Project Music). Es la única cuenta para este flujo. Si la sesión no la tiene conectada, pídele a Ricardo que la conecte y detente el trabajo de video.
+Dueño fijo: **bujiaprojectmusic@gmail.com** (Bujia Project Music). Todo el material de video vive en sus carpetas. Se llega con el conector de esa cuenta o con el de una cuenta que tenga las carpetas compartidas como editor, como la personal de Ricardo. Si la sesión no abre Entrada y Salida por id, sigue el [paso 0](../SKILL.md#paso-0-drive-de-bujía-project-music) y detente el trabajo de video.
 
 | Pieza | Nombre | Id |
 | --- | --- | --- |
 | Raíz | Bujia Video | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` |
-| Clips crudos | Entrada | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` |
+| Clips crudos | Entrada (hoy `00 Entrada`) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` |
 | Terminados y fichas | Salida | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` |
 
 Enlaces: [raíz](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0), [Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ), [Salida](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h).
 
 La carpeta de cada video se crea **dentro** de Entrada y, al cerrar, con el mismo nombre dentro de Salida: `AAAA-MM-DD - titulo-corto`. Esas dos carpetas padre ya existen. No crees otra raíz ni otra Entrada.
 
-| Función | En el conector de bujiaprojectmusic@gmail.com |
+| Función | En el conector de Drive |
 | --- | --- |
 | Buscar | `search` o `search_files` |
 | Listar una carpeta | `list_folder` con el id de arriba |
@@ -27,9 +27,11 @@ La carpeta de cada video se crea **dentro** de Entrada y, al cerrar, con el mism
 | Leer un archivo | `read_file`, `download_file` o `download_file_content` |
 | Subir texto o un binario chico | `create_file` |
 
-El paso 0 lista `Bujia Video` y confirma Entrada y Salida. Con eso basta para saber que la cuenta responde. No crees una carpeta de prueba.
+El paso 0 abre Entrada y Salida por id y confirma que el dueño es bujiaprojectmusic@gmail.com. Con eso basta para saber que el conector llega. No crees una carpeta de prueba.
 
-Si la sesión tiene otro conector de Drive, no lo uses para Bujía Video. La cuenta tiene que ser bujiaprojectmusic@gmail.com.
+Una cuenta con la carpeta compartida puede no ver la raíz `Bujia Video`. No hace falta: trabaja con los ids de Entrada y Salida. Lo que esa cuenta crea adentro queda en la carpeta del taller, con esa cuenta como dueña del archivo.
+
+No uses para Bujía Video una carpeta que no sea de bujiaprojectmusic@gmail.com, aunque se llame igual.
 
 ### Tamaño
 
@@ -41,7 +43,7 @@ Cuando el archivo no quepa:
 - El video terminado se queda en el enlace de exportación del editor. Ese enlace se pega en la ficha y se le manda a Ricardo.
 - No guardes el mp4 en el repositorio y no cambies de cuenta de Drive para intentar subirlo.
 
-Leer un clip pesado tiene el mismo techo. Lista la carpeta, lee los que sí quepan y, para el resto, pasa el enlace de Drive al conector de OpusClip. Si ese conector rechaza el archivo porque es privado, dilo y pídele a Ricardo una de estas dos cosas: acceso de lectura a **ese** archivo, o el camino de subida que el plan de OpusClip permita. No hagas pública la carpeta Bujia Video.
+Leer también tiene techo. El conector de Google Drive de Claude rechaza la descarga de un archivo de más de 10 MB (visto el 2026-12-07 con un clip de 16 MB), así que un clip de iPhone casi nunca baja por ahí. Otros conectores pueden tener otro tope: prueba con el clip más chico y no insistas si lo rechaza. Lista la carpeta, lee los que sí quepan y, para el resto, pasa el enlace de Drive al conector de OpusClip. Si ese conector rechaza el archivo porque es privado, dilo y pídele a Ricardo una de estas dos cosas: acceso de lectura a **ese** archivo, o el camino de subida que el plan de OpusClip permita. No hagas pública la carpeta Bujia Video.
 
 ## Álbum Bujia en iCloud
 
