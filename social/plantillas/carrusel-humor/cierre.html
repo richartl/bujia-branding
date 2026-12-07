@@ -1,4 +1,4 @@
-<section class="slide cierre">
+<section class="slide cierre{{#sitio}} con-sitio{{/sitio}}">
   <div class="punchline" data-ajusta data-campo="punchline" data-min="60"><div class="t">{{punchline}}</div></div>
   <div class="hoja">
     <div class="fotos fotos-{{n_fotos}}">
@@ -8,6 +8,7 @@
     <div class="telefono" data-ajusta data-campo="whatsapp" data-min="34"><div class="t">{{whatsapp}}</div></div>
     <div class="logo-pos">{{logo_html}}</div>
     <div class="direccion" data-ajusta data-campo="direccion" data-min="16"><div class="t">{{direccion}}</div></div>
+    {{#sitio}}<div class="sitio" data-ajusta data-campo="sitio" data-min="16"><div class="t">{{sitio}}</div></div>{{/sitio}}
     <div class="cuenta" data-ajusta data-campo="cuenta" data-min="16"><div class="t">{{cuenta}}</div></div>
   </div>
 </section>

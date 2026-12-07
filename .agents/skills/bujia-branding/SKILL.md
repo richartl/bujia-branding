@@ -27,7 +27,9 @@ Para cualquier diseño de fachada, consulta la [regla de fachada actual](../../.
 
 ## Carruseles
 
-Para un carrusel de Instagram sigue [references/carruseles.md](references/carruseles.md). Fotos reales, sin stickers ni jirafa salvo que Ricardo los pida, el chiste en la propia foto, y publicación solo con su visto bueno sobre la vista previa final. Para armar los slides (y los avisos del taller) con las fuentes, los colores y el logo exactos, usa la [herramienta de piezas de redes](../../../social/herramientas/README.md).
+Cuando Ricardo pida un carrusel, unos slides o un post de varias imágenes, sigue la [guía](../../../social/carrusel/GUIA.md): entrevista corta, cuántos slides, plan para su visto bueno y recién entonces el render. El tono de salida es humor; si el post es informativo, le ayudas a ordenar los puntos sin inventar datos ni precios.
+
+Las reglas aprendidas en el carrusel «te hace más guapo/a» están en [references/carruseles.md](references/carruseles.md). Fotos reales del catálogo del Drive, sin stickers ni jirafa salvo que Ricardo los pida, el chiste o el punto en la propia foto, y publicación solo en Instagram con su visto bueno sobre la vista previa final. Para armar los slides (humor, informativo o un aviso del taller) con las fuentes, los colores y el logo exactos, usa la [herramienta de piezas de redes](../../../social/herramientas/README.md).
 
 Para una historia de un artículo en venta, usa la [plantilla story-venta](../../../social/plantillas/story-venta/README.md). Misma regla de fotos reales: léelas en las convenciones antes de elegirlas. Sin stickers, sin jirafa y sin imágenes generadas. El sticker de enlace y la música se agregan en la app. No publiques si el texto dice «vendido».
 

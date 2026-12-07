@@ -1,5 +1,5 @@
 nombre: carrusel-humor
-descripcion: Carrusel de humor para Instagram. Fondo negro, borde amarillo, paneles con marco de color y fotos reales. Estructura aprobada en references/carruseles.md.
+descripcion: "Carrusel de humor para Instagram, de 2 a 10 slides (lo habitual es 4 a 6). Fondo negro, borde amarillo, paneles con marco de color y fotos reales. El número no está fijo: portada, los chistes que hagan falta y un cierre. Reglas en references/carruseles.md y el paso a paso en social/carrusel/GUIA.md."
 ancho: 1080
 alto: 1350
 min_slides: 2
@@ -47,4 +47,5 @@ tipos:
       llamado: {tipo: texto, por_defecto: "Agenda por WhatsApp"}
       whatsapp: {tipo: texto, por_defecto: {contacto: whatsapp}}
       direccion: {tipo: texto, por_defecto: {contacto: direccion}}
+      sitio: {tipo: texto, descripcion: "Opcional. Si lo escribes, entra bajo la dirección. Sin valor, el cierre queda como el carrusel aprobado."}
       cuenta: {tipo: texto, por_defecto: {contacto: instagram}}

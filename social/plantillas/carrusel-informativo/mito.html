@@ -1,0 +1,15 @@
+<section class="slide mito">
+  <div class="cabeza">
+    <div class="etiqueta" data-ajusta data-campo="etiqueta" data-min="32"><div class="t">{{etiqueta}}</div></div>
+    <div class="logo-pos">{{logo_html}}</div>
+  </div>
+  <div class="bloque bloque-mito">
+    <div class="rotulo-bloque" data-ajusta data-campo="rotulo_mito" data-min="28"><div class="t">{{rotulo_mito}}</div></div>
+    <div class="prosa" data-ajusta data-campo="mito" data-min="22"><div class="t">{{mito}}</div></div>
+  </div>
+  <div class="bloque bloque-taller">
+    <div class="rotulo-bloque" data-ajusta data-campo="rotulo_taller" data-min="28"><div class="t">{{rotulo_taller}}</div></div>
+    <div class="prosa" data-ajusta data-campo="taller" data-min="22"><div class="t">{{taller}}</div></div>
+  </div>
+  {{#foto}}<div class="marco-foto" style="--marco:var(--{{marco_var}})"><div class="foto-caja"><img class="foto" src="{{src}}" style="object-position:{{pos}}" alt=""></div></div>{{/foto}}
+</section>

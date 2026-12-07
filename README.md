@@ -30,7 +30,7 @@ Las referencias se agrupan por cultura punk, ilustración, serigrafía, fanzines
 
 ## Carruseles
 
-Los carruseles aprobados viven en [social/carruseles](social/carruseles/). Las reglas para armar uno nuevo están en la [skill de branding](.agents/skills/bujia-branding/references/carruseles.md). Se publican en Instagram solo con el visto bueno de Ricardo.
+Los carruseles aprobados viven en [social/carruseles](social/carruseles/). Para armar uno nuevo, el asistente sigue la [guía](social/carrusel/GUIA.md): entrevista, número de slides, plan y render. Las reglas aprendidas en el carrusel de humor están en la [skill de branding](.agents/skills/bujia-branding/references/carruseles.md). Las plantillas `carrusel-humor` y `carrusel-informativo` se arman con la [herramienta de redes](social/herramientas/README.md). Se publican en Instagram solo con el visto bueno de Ricardo.
 
 ## Historias de venta
 
