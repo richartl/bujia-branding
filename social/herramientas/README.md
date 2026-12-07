@@ -66,3 +66,4 @@ Tardan unos 5 segundos. Incluyen un render real con Chromium.
 
 - No elige ni retoca fotos, no genera imágenes y no publica.
 - No compone video; para eso está [video/herramientas](../../video/herramientas/README.md).
+- No arma historias de 1080 × 1920. Una historia de venta va con [story-venta](../plantillas/story-venta/README.md). No lleva `plantilla.yaml`, así este comando no la mezcla con `aviso` y `carrusel-humor`.

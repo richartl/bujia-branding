@@ -29,6 +29,8 @@ Para cualquier diseño de fachada, consulta la [regla de fachada actual](../../.
 
 Para un carrusel de Instagram sigue [references/carruseles.md](references/carruseles.md). Fotos reales, sin stickers ni jirafa salvo que Ricardo los pida, el chiste en la propia foto, y publicación solo con su visto bueno sobre la vista previa final. Para armar los slides (y los avisos del taller) con las fuentes, los colores y el logo exactos, usa la [herramienta de piezas de redes](../../../social/herramientas/README.md).
 
+Para una historia de un artículo en venta, usa la [plantilla story-venta](../../../social/plantillas/story-venta/README.md). Misma regla de fotos reales: léelas en las convenciones antes de elegirlas. Sin stickers, sin jirafa y sin imágenes generadas. El sticker de enlace y la música se agregan en la app. No publiques si el texto dice «vendido».
+
 ## Ayudantes de generación e ilustración
 
 El protocolo de edición manda: elige la modalidad y el método menos invasivo. Un ayudante generativo no sustituye una edición localizada ni la decisión del propietario. Los detalles de Recraft están en [references/recraft.md](references/recraft.md).

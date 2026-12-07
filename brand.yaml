@@ -59,6 +59,7 @@ tipografia:
 formatos:
   carrusel_instagram: {ancho: 1080, alto: 1350, archivo: jpg}
   video_vertical: {ancho: 1080, alto: 1920, segundos_objetivo: 60, segundos_maximo: 180}
+  story_instagram: {ancho: 1080, alto: 1920, archivo: png}
 
 contacto:                            # datos fijos del taller; las plantillas de social/plantillas los toman de aquí
   whatsapp: "56 1862 2447"

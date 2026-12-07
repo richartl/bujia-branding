@@ -1,5 +1,9 @@
 # Historial
 
+## Historias de venta
+
+- Se añadió [social/plantillas/story-venta](social/plantillas/story-venta/README.md): una historia de Instagram de 1080 × 1920 para un artículo en venta, a partir de un YAML. La variante punk es la de la historia del bajo Ibanez. Los colores, las fuentes y el logo salen de [brand.yaml](brand.yaml).
+
 ## Recursos del Drive
 
 - Se añadieron las [convenciones](recursos/CONVENCIONES.md), el [catálogo](recursos/catalogo.jsonl) (529 fichas) y los [ids de carpeta](recursos/folder_ids.json). Las fotos, los videos y las ilustraciones siguen en el Drive de bujiaprojectmusic@gmail.com.
