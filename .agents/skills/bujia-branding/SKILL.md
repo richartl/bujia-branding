@@ -25,7 +25,7 @@ Para cualquier diseño de fachada, consulta la [regla de fachada actual](../../.
 
 ## Carruseles
 
-Para un carrusel de Instagram sigue [references/carruseles.md](references/carruseles.md). Fotos reales, sin stickers ni jirafa salvo que Ricardo los pida, el chiste en la propia foto, y publicación solo con su visto bueno sobre la vista previa final.
+Para un carrusel de Instagram sigue [references/carruseles.md](references/carruseles.md). Fotos reales, sin stickers ni jirafa salvo que Ricardo los pida, el chiste en la propia foto, y publicación solo con su visto bueno sobre la vista previa final. Para armar los slides (y los avisos del taller) con las fuentes, los colores y el logo exactos, usa la [herramienta de piezas de redes](../../../social/herramientas/README.md).
 
 ## Ayudantes de generación e ilustración
 

@@ -1,0 +1,20 @@
+nombre: aviso
+descripcion: Aviso del taller en una sola imagen (horario, cierre por vacaciones, promo). Con foto opcional en un recuadro con marco.
+ancho: 1080
+alto: 1350
+min_slides: 1
+max_slides: 1
+estilo: estilo.css
+tipos:
+  aviso:
+    descripcion: Sello, título, texto corto, dato (fecha u horario), cuenta y logo. Si llevas foto, entra en un recuadro entre el título y el texto.
+    archivo: aviso.html
+    campos:
+      etiqueta: {tipo: texto, por_defecto: "Aviso", max: 14, descripcion: "Sello manuscrito arriba a la izquierda"}
+      titulo: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      texto: {tipo: rico, descripcion: "Una o dos frases cortas"}
+      dato: {tipo: rico, requerido: true, descripcion: "Fecha u horario; va en el recuadro amarillo"}
+      foto: {tipo: foto, descripcion: "Ruta o {ruta, enfoque}"}
+      marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: jade, descripcion: "Color del marco de la foto"}
+      whatsapp: {tipo: texto, por_defecto: {contacto: whatsapp}}
+      cuenta: {tipo: texto, por_defecto: {contacto: instagram}}

@@ -1,0 +1,25 @@
+# Reproduce los textos del carrusel aprobado «te hace más guapo/a».
+# Las fotos de ejemplo son marcadores de posición planos. En una pieza real van fotos reales.
+# Rutas relativas a este archivo. Entrecomilla los textos que llevan *resalte*.
+plantilla: carrusel-humor
+encabezado: "Por qué traer tu instrumento a Bujía te hace *más guapo/a*:"
+slides:
+  - tipo: portada
+    titulo: "Por qué traer tu instrumento a Bujía te hace más *guapo/a*"
+    fotos: [fotos/vertical-1.jpg, fotos/vertical-2.jpg]
+
+  - tipo: chiste-dos-paneles
+    paneles:
+      - {texto: "Con la acción bajita, tus dedos parecen *manicurados*", foto: fotos/horizontal-1.jpg, marco: jade}
+      - {texto: "Sin zumbido, la gente te ve a ti y no *al ruido*", foto: {ruta: fotos/vertical-1.jpg, enfoque: arriba}, marco: amarillo}
+
+  - tipo: chiste-dos-paneles
+    paneles:
+      - {texto: "Trastes limpios, diapasón feliz y tu aura *restaurada*", foto: fotos/vertical-2.jpg, marco: coral}
+      - {texto: "Tu bajo deja de sonar a refri, y tu carisma *también*", foto: fotos/horizontal-2.jpg, marco: jade, rotulo: "BZZZZ!"}
+
+  - tipo: cierre
+    punchline: "Bueno, guapo/a no te garantizamos... pero que suene *chingón, eso sí!*"
+    fotos: [fotos/horizontal-1.jpg, fotos/horizontal-2.jpg]
+
+caption: caption.txt

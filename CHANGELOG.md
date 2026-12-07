@@ -10,6 +10,7 @@
 
 - Se registró el carrusel aprobado «Por qué traer tu instrumento a Bujía te hace más guapo/a» en [social/carruseles/2026-12-04-bujia-te-hace-mas-guapo](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/README.md). Sigue pendiente de publicar.
 - La skill de branding ahora tiene las reglas de carruseles de humor: fotos reales, sin stickers ni jirafa salvo pedido, y publicación en Instagram solo con el visto bueno de Ricardo.
+- Se añadió [social/herramientas](social/herramientas/README.md): un comando que arma carruseles de humor y avisos del taller (JPG de 1080 × 1350) a partir de un archivo de especificación, con las fuentes, los colores y el logo de [brand.yaml](brand.yaml). Las fotos siguen siendo reales y las elige el agente. Trae las plantillas `carrusel-humor` y `aviso` en [social/plantillas](social/plantillas/carrusel-humor/ejemplo/pieza.yaml), las fuentes oficiales en [identity/fonts](identity/fonts) y la clave `contacto` en `brand.yaml`.
 
 ## Videos cortos
 

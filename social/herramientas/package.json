@@ -1,0 +1,14 @@
+{
+  "name": "bujia-social",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arma piezas de redes de Bujía a partir de plantillas, brand.yaml y fotos reales.",
+  "type": "module",
+  "bin": { "bujia-social": "bujia_social.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "playwright": "~1.63.0",
+    "yaml": "^2.6.0"
+  }
+}

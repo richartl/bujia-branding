@@ -1,0 +1,14 @@
+<section class="slide aviso">
+  <div class="cabeza">
+    <div class="etiqueta" data-ajusta data-campo="etiqueta" data-min="40"><div class="t">{{etiqueta}}</div></div>
+    <div class="logo-pos">{{logo_html}}</div>
+  </div>
+  <div class="titulo" data-ajusta data-campo="titulo" data-min="64"><div class="t">{{titulo}}</div></div>
+  {{#foto}}<div class="marco-foto" style="--marco:var(--{{marco_var}})"><div class="foto-caja"><img class="foto" src="{{src}}" style="object-position:{{pos}}" alt=""></div></div>{{/foto}}
+  {{#texto}}<div class="texto" data-ajusta data-campo="texto" data-min="26"><div class="t">{{texto}}</div></div>{{/texto}}
+  <div class="dato" data-ajusta data-campo="dato" data-min="48"><div class="t">{{dato}}</div></div>
+  <div class="pie">
+    <div class="wa" data-ajusta data-campo="whatsapp" data-min="20"><div class="t">WhatsApp {{whatsapp}}</div></div>
+    <div class="cta" data-ajusta data-campo="cuenta" data-min="20"><div class="t">{{cuenta}}</div></div>
+  </div>
+</section>

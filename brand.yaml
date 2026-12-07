@@ -59,3 +59,8 @@ tipografia:
 formatos:
   carrusel_instagram: {ancho: 1080, alto: 1350, archivo: jpg}
   video_vertical: {ancho: 1080, alto: 1920, segundos_objetivo: 60, segundos_maximo: 180}
+
+contacto:                            # datos fijos del taller; las plantillas de social/plantillas los toman de aquí
+  whatsapp: "56 1862 2447"
+  direccion: "Abasolo 105, Col. del Carmen, Texcoco"
+  instagram: "@bujiaprojectmusic"

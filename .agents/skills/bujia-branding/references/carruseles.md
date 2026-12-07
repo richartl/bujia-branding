@@ -36,6 +36,10 @@ Cuatro slides de 1080 × 1350 px.
 
 Esos HEX son los de la [paleta oficial](../../../../identity/colors.md#paleta-oficial), que salió de esta pieza. El logo no se redibuja: se compone el archivo maestro.
 
+## Cómo se arma
+
+El texto, los marcos, los colores, las fuentes y el logo los compone la herramienta [social/herramientas](../../../../social/herramientas/README.md); no los dibujes con un generador de imágenes. Tú eliges las fotos reales y escribes un archivo de especificación (plantilla `carrusel-humor`, o `aviso` para un aviso del taller). Corre `validar` y luego `armar`, abre los JPG y revísalos como siempre antes de mostrárselos a Ricardo.
+
 ## Fotos del equipo
 
 No uses `IMG_3223` ni `IMG_3224`. Son del local anterior. En el slide del equipo usa fotos actuales del taller de Texcoco, con las camisas de Bujía.

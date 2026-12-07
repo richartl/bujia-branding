@@ -1,0 +1,52 @@
+/* Cartel de taller: colores planos, marcos gruesos, rotaciones de 1-2 grados.
+   Los colores salen de las variables que inyecta el CLI desde brand.yaml. No escribas HEX aquí. */
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--fondo)}
+.slide::after{content:"";position:absolute;inset:18px;border:14px solid var(--acento-secundario);border-radius:12px;pointer-events:none;z-index:20}
+.t{font-family:var(--fuente-titular);font-weight:900;text-transform:uppercase;line-height:.94;text-align:center;word-spacing:.06em;text-wrap:balance}
+.pegada{position:relative;overflow:hidden;border:6px solid var(--texto);border-radius:6px;min-height:0}
+
+/* encabezado y logo de los slides de chiste */
+.cab{position:absolute;left:56px;top:56px;width:700px;height:104px;font-size:44px;color:var(--texto)}
+.cab .t{text-align:left;line-height:.98}
+.chiste .logo-pos{position:absolute;right:56px;top:60px;width:216px}
+
+/* paneles */
+.panel{position:absolute;left:56px;width:968px;height:546px;padding:12px;display:flex;gap:12px;background:var(--marco);overflow:hidden;border-radius:8px}
+.panel-1{top:176px}
+.panel-2{top:742px;flex-direction:row-reverse}
+.recuadro{flex:0 0 548px;background:var(--fondo);border:4px solid var(--texto);border-radius:8px;padding:18px 22px;font-size:96px;color:var(--texto);justify-content:center;transform:rotate(-.8deg)}
+.panel-2 .recuadro{transform:rotate(.8deg)}
+.foto-caja{position:relative;flex:1;min-width:0;overflow:hidden;border:6px solid var(--fondo);border-radius:6px;transform:rotate(-1.4deg) scale(1.03)}
+.panel-2 .foto-caja{transform:rotate(1.2deg) scale(1.03)}
+.rotulo{position:absolute;left:14px;bottom:20px;transform:rotate(-4deg);background:var(--acento-secundario);color:var(--fondo);border:5px solid var(--fondo);padding:0 18px 4px;font-family:var(--fuente-gestual);font-size:68px;line-height:1.05;white-space:nowrap}
+
+/* una sola foto */
+.una-foto .marco-foto{position:absolute;left:56px;top:176px;width:968px;height:770px;background:var(--marco);padding:12px;border-radius:8px;overflow:hidden}
+.una-foto .foto-caja{width:100%;height:100%;transform:rotate(.8deg) scale(1.02)}
+.una-foto .recuadro{position:absolute;left:84px;top:930px;width:912px;height:340px;flex:none;transform:rotate(-1deg);font-size:104px;border-color:var(--marco);border-width:6px;z-index:5}
+
+/* portada y cierre */
+.portada .titulo{position:absolute;left:68px;top:64px;width:944px;height:610px;font-size:150px;color:var(--texto)}
+.portada .fotos{position:absolute;left:56px;top:716px;width:968px;height:518px}
+.portada .logo-pos{position:absolute;left:340px;bottom:34px;width:400px;z-index:5}
+.fotos{display:grid;gap:20px}
+.fotos-1{grid-template-columns:1fr}
+.fotos-2{grid-template-columns:1fr 1fr}
+.fotos-3{grid-template-columns:1.15fr 1fr;grid-template-rows:1fr 1fr}
+.fotos-3 .pegada:first-child{grid-row:1 / 3}
+.fotos .pegada:nth-child(odd){transform:rotate(-1.2deg)}
+.fotos .pegada:nth-child(even){transform:rotate(1deg)}
+
+.cierre .punchline{position:absolute;left:68px;top:64px;width:944px;height:500px;font-size:132px;color:var(--texto)}
+.cierre .hoja{position:absolute;left:56px;top:588px;width:968px;height:706px;background:var(--acento-secundario);border-radius:8px;overflow:hidden;color:var(--fondo)}
+.cierre .fotos{position:absolute;left:22px;top:22px;width:924px;height:376px}
+.cierre .pegada{border-color:var(--fondo)}
+.cierre .llamado{position:absolute;left:34px;top:422px;width:540px;height:58px;font-size:50px;color:var(--fondo)}
+.cierre .llamado .t{text-align:left}
+.cierre .telefono{position:absolute;left:28px;top:486px;width:560px;height:92px;background:var(--fondo);border-radius:8px;padding:0 20px;font-family:var(--fuente-datos);color:var(--texto);font-size:84px;transform:rotate(-1deg)}
+.cierre .telefono .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;letter-spacing:-.02em;white-space:nowrap;line-height:1}
+.cierre .logo-pos{position:absolute;right:42px;top:436px;width:290px;transform:rotate(-2deg)}
+.cierre .direccion{position:absolute;left:34px;top:604px;width:440px;height:80px;font-size:32px;color:var(--fondo)}
+.cierre .cuenta{position:absolute;right:34px;top:624px;width:440px;height:44px;font-size:32px;color:var(--fondo)}
+.cierre .direccion .t,.cierre .cuenta .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;line-height:1.1;text-align:left}
+.cierre .cuenta .t{text-align:right}
