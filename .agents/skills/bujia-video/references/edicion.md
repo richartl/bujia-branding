@@ -4,7 +4,7 @@ Complemento de la [skill de video](../SKILL.md) y de las [directrices](../../../
 
 ## Qué entra
 
-Lee todos los videos de la carpeta de Entrada de ese día. Quédate con lo que muestra la acción o dice la idea del beat. Deja fuera:
+Lee todos los videos de la carpeta de 00 Entrada de ese día. Quédate con lo que muestra la acción o dice la idea del beat. Deja fuera:
 
 - la misma acción repetida, salvo que la segunda toma se entienda mejor;
 - un plano fuera de foco, movido sin intención, o tan oscuro que no se vea la pieza;
@@ -79,7 +79,7 @@ El último segundo muestra el [logo ovalado maestro](../../../../masters/logo/bu
 - 9:16, 1080 × 1920, píxeles cuadrados.
 - El plano llena el cuadro. Recorta con intención (la cara, las manos, la pieza) y conserva lo que el beat necesita.
 - H.264 o el formato que la red pida al exportar, con audio AAC.
-- El archivo de trabajo y el export viven en la carpeta de Salida de ese video en Drive, o en el enlace de exportación si el archivo no cabe en el conector. El mp4 no se commitea.
+- El archivo de trabajo y el export viven en 40 Producido/Videos, en la carpeta de ese video en Drive, o en el enlace de exportación si el archivo no cabe en el conector. El mp4 no se commitea.
 
 ## Antes de la vista previa
 

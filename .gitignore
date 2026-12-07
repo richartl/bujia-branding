@@ -5,3 +5,17 @@ Desktop.ini
 *~
 
 node_modules/
+__pycache__/
+*.pyc
+
+# Ingesta iCloud. La sesión, el estado y los registros no entran al repositorio.
+video/ingesta/config.env
+video/ingesta/rclone.conf
+video/ingesta/cookies/
+video/ingesta/mirror/
+video/ingesta/state/
+video/ingesta/logs/
+video/ingesta/mfa_code
+video/ingesta/login.status
+video/ingesta/last-manifest.json
+icloud-bujia-staging/

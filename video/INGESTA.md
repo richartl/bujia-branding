@@ -30,18 +30,20 @@ En cada corrida:
 
 - Baja solo el álbum «Bujia».
 - Baja solo lo nuevo desde la última corrida, en calidad original.
-- Un archivo es nuevo si su nombre todavía no está en Entrada.
+- Un archivo es nuevo si todavía no está en el registro de la ingesta (nombre y tamaño ya subidos). Por eso se puede mover o renombrar lo que ya está en 00 Entrada sin que se vuelva a bajar.
 - No abre otros álbumes ni la fototeca completa.
 
 Si `icloudpd` no está en esa computadora, o la sesión no responde, dilo y detente. No improvises otra descarga en la Mac ni pidas la fototeca.
 
+La corrida la hacen los scripts de [ingesta](ingesta/README.md). En la computadora del asistente se invocan desde `/home/box/icloud-bujia/` (`ingest.sh "título"`). El repositorio guarda el código. No guarda `config.env`, `rclone.conf`, cookies, `state/` ni `logs/`.
+
 ### 4. Destino
 
-Antes de crear la carpeta o de subir, cumple el [paso 0](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music): el conector de Google Drive tiene que abrir Entrada por id y la carpeta tiene que ser de **bujiaprojectmusic@gmail.com**. Si no llega, pídele a Ricardo que la comparta o conecte esa cuenta y detente la corrida.
+Antes de crear la carpeta o de subir, cumple el [paso 0](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music): el conector de Google Drive tiene que abrir **00 Entrada** por id y la carpeta tiene que ser de **bujiaprojectmusic@gmail.com**. Si no llega, pídele a Ricardo que la comparta o conecte esa cuenta y detente la corrida.
 
-El destino es Bujia Video > Entrada, id `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ`:
+El destino es **00 Entrada**, en la raíz de la unidad de bujiaprojectmusic, id `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` (antes se llamaba Bujia Video > Entrada; el id no cambió):
 
-[Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ)
+[00 Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ)
 
 Dentro, una subcarpeta por video:
 
@@ -50,6 +52,8 @@ Dentro, una subcarpeta por video:
 La fecha es la del pedido, salvo que Ricardo indique otra. El título va en minúsculas y con guiones. «setup jazz bass» queda `setup-jazz-bass`. Ejemplo: `2026-12-04 - setup-jazz-bass`. Si esa carpeta ya existe, reutilízala.
 
 Los clips se quedan en Drive. No entran al repositorio.
+
+00 Entrada es solo la bandeja de llegada. Cuando un clip se usa o se clasifica, se mueve a `10 Material/AAAA/MM` con el nombre `AAAA-MM-DD_tipo_tema_detalle_NNN.ext` y se registra en el [catálogo](../recursos/catalogo.jsonl). El árbol completo y las reglas están en [CONVENCIONES.md](../recursos/CONVENCIONES.md).
 
 ### 5. Confirmación
 
@@ -68,7 +72,7 @@ Si Ricardo lo pide, sigue la skill desde la propuesta de montaje:
 
 - lista de cortes y duración;
 - edición con el conector de OpusClip o, si no alcanza, con ffmpeg;
-- carpeta Salida, id `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h`, con el mismo nombre de subcarpeta: [Salida](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h);
+- carpeta **40 Producido/Videos** (antes Bujia Video > Salida), id `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h`, con el mismo nombre de subcarpeta: [40 Producido/Videos](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h);
 - vista previa que se reproduzca en el celular.
 
 Publicar espera su visto bueno explícito sobre esa vista previa final. Un sí a la ingesta no publica.
@@ -88,4 +92,4 @@ La alternativa de respaldo es un álbum compartido con sitio público. Apple lo 
 
 ## Qué no se escribe
 
-Contraseñas, códigos de 2FA y rutas de cookies o de la sesión de iCloud no se escriben en el repositorio, en la ficha, en el changelog ni en un issue. El código que Ricardo dicte se usa en esa corrida y no se copia a un archivo.
+Contraseñas, códigos de 2FA y rutas de cookies o de la sesión de iCloud no se escriben en el repositorio, en la ficha, en el changelog ni en un issue. El código que Ricardo dicte se usa en esa corrida y no se copia a un archivo. Tampoco se versionan `config.env`, `rclone.conf`, `cookies/`, `mirror/`, `state/`, `logs/` ni `mfa_code`.

@@ -12,7 +12,7 @@ El guion se entrega antes de grabar. Ricardo lo lee en el celular, casi siempre 
 4. **Beats.** De 3 a 5. Cada beat es una idea, no un párrafo. Orden: qué se ve y qué se dice.
 5. **Cierre.** Una frase y una llamada a la acción concreta (escribir, pasar al taller, probar el instrumento).
 6. **Tomas numeradas.** Cada toma incluye ángulo, distancia, movimiento, iluminación y la línea o la acción.
-7. **Cómo mandar el material.** El enlace de la carpeta de Entrada y los pasos para subir desde el celular.
+7. **Cómo mandar el material.** El enlace de la carpeta en 00 Entrada y los pasos para subir desde el celular.
 
 ## Cómo escribir las tomas
 
@@ -39,6 +39,6 @@ El texto que le llega a Ricardo sigue la [ingesta](../../../../video/INGESTA.md)
 
 1. Agrega todos los videos de la toma al álbum de Fotos «Bujia», también los que salieron mal. El iPhone los sube a iCloud.
 2. Cuando ya estén en el álbum, pide la ingesta. Por ejemplo: «sube los clips de Bujia, título: reseña pedal fuzz».
-3. El enlace de la carpeta de Entrada va en el mensaje para que los vea después.
+3. El enlace de la carpeta en 00 Entrada va en el mensaje para que los vea después.
 
 Todos los archivos de esa carpeta se pueden usar. El montaje descarta después, y solo cuando él lo pida.

@@ -7,4 +7,6 @@
 5. Actualiza el catálogo y registra las decisiones del propietario según el [flujo de recursos](docs/ASSET_WORKFLOW.md).
 6. Para un video corto de redes, sigue la [skill de video](.agents/skills/bujia-video/SKILL.md) y las [directrices](video/DIRECTRICES.md). El paso 0 comprueba el Drive de bujiaprojectmusic@gmail.com antes de escribir el guion o de tocar un clip. El recorrido está en [video/README.md](video/README.md).
 
+Antes de elegir fotos, videos o ilustraciones del Drive, lee las [convenciones de recursos](recursos/CONVENCIONES.md).
+
 El propietario decide qué se aprueba. Si tu herramienta carece de acceso, edición o generación, indica el límite concreto y entrega el trabajo que sí pudiste hacer. Afirma únicamente lo que ejecutaste y verificaste.

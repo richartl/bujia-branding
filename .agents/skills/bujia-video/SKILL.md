@@ -7,6 +7,8 @@ description: Produce videos cortos de redes de Bujía Project Music a partir de 
 
 Sigue la secuencia de [AGENTS.md](../../../AGENTS.md). Las reglas de estética, ritmo y publicación están en [video/DIRECTRICES.md](../../../video/DIRECTRICES.md). El flujo para una persona está en [video/README.md](../../../video/README.md). Los clips llegan por el [manifiesto de ingesta](../../../video/INGESTA.md). La identidad gráfica sigue la [guía visual](../../../BRAND_GUIDELINES.md): el video usa el taller que ya existe y no inventa otro.
 
+Antes de elegir clips u otro material del Drive, lee las [convenciones de recursos](../../../recursos/CONVENCIONES.md). El árbol, los nombres y las reglas de uso y licencia están ahí. Las fichas de cada archivo están en [catalogo.jsonl](../../../recursos/catalogo.jsonl).
+
 Esta skill vale para cualquier agente: Grok Bot, Cursor, Claude Code y los demás. Las herramientas se nombran por función. La equivalencia con un conector concreto está en [references/herramientas.md](references/herramientas.md). Revisa el esquema vigente de cada herramienta antes de llamarla.
 
 El propietario decide qué se publica. Afirma únicamente lo que ejecutaste y verificaste.
@@ -16,7 +18,7 @@ El propietario decide qué se publica. Afirma únicamente lo que ejecutaste y ve
 El material vive en el Drive de **bujiaprojectmusic@gmail.com**, la cuenta Bujia Project Music. Antes de escribir el guion, crear carpetas, leer clips o editar, comprueba que tu conector de Google Drive llega a esas carpetas. La comprobación es por carpeta, no por cuenta: sirve el conector de la cuenta del taller y también el de una cuenta con la que Ricardo haya compartido las carpetas, como su cuenta personal.
 
 1. El conector tiene que poder buscar, crear carpetas, leer archivos y subir archivos.
-2. Abre por id `Entrada` (`1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ`) y `Salida` (`15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h`). El id manda: el nombre puede cambiar (hoy Entrada se llama `00 Entrada`).
+2. Abre por id `00 Entrada` (`1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ`) y `40 Producido/Videos` (`15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h`). El id manda: antes se llamaban Entrada y Salida, dentro de Bujia Video.
 3. Confirma en los datos de cada carpeta que el dueño es bujiaprojectmusic@gmail.com.
 
 Si el conector no está, alguna de las dos carpetas no abre, el dueño es otro o faltan esas funciones, dile a Ricardo cuál carpeta falta y pídele una de dos cosas: compartirla como editor con la cuenta que tiene conectada, o conectar el Drive de bujiaprojectmusic@gmail.com. Dile que hace falta buscar, crear carpetas, leer y subir. Detente hasta que lo haga. No crees carpetas en otro Drive, no busques una carpeta con nombre parecido y no sustituyas esa carpeta por correo, chat u otra ruta.
@@ -33,8 +35,8 @@ Cada vez que Ricardo diga que va a hacer un video, entrega el guion **antes** de
 
 Hay seis puntos de control. No te saltes uno ni publiques en medio del montaje.
 
-1. **Guion.** Escríbelo con la [plantilla](references/guion.md), créalo para leerse en el celular y guárdalo en Notion si ese conector está disponible. Crea la carpeta del video dentro de Entrada y mándale a Ricardo el guion, el enlace de Notion y el enlace de la carpeta.
-2. **Grabación e ingesta.** Ricardo graba con el iPhone y agrega los clips al álbum de Fotos «Bujia». El iPhone los sube a iCloud. Cuando él lo pide, sigue el [manifiesto de ingesta](../../../video/INGESTA.md) y déjalos en la carpeta de Entrada. Todos los videos de esa carpeta se pueden usar. La lista de cortes espera otro pedido.
+1. **Guion.** Escríbelo con la [plantilla](references/guion.md), créalo para leerse en el celular y guárdalo en Notion si ese conector está disponible. Crea la carpeta del video dentro de 00 Entrada y mándale a Ricardo el guion, el enlace de Notion y el enlace de la carpeta.
+2. **Grabación e ingesta.** Ricardo graba con el iPhone y agrega los clips al álbum de Fotos «Bujia». El iPhone los sube a iCloud. Cuando él lo pide, sigue el [manifiesto de ingesta](../../../video/INGESTA.md) y déjalos en 00 Entrada. Todos los videos de esa carpeta se pueden usar. La lista de cortes espera otro pedido.
 3. **Propuesta de montaje.** Lee los clips y entrégale la lista de cortes, la duración elegida y lo que vas a dejar fuera. Si el material no alcanza para el guion, dilo ahí.
 4. **Edición.** Monta con el conector de OpusClip en lo que el plan permita. Si no alcanza, sigue con ffmpeg en la máquina del agente. Reglas en [references/edicion.md](references/edicion.md).
 5. **Vista previa.** Mándale un enlace que se reproduzca en el celular, la duración real y el texto de la publicación. Una pregunta basta: si lo publicas así.
@@ -50,7 +52,7 @@ El guion cabe en una pantalla de celular. Lleva:
 - De 3 a 5 beats. Quédate en ese rango, salvo que Ricardo pida otra estructura.
 - Cierre con una llamada a la acción.
 - Tomas numeradas. Cada toma dice ángulo, distancia, movimiento e iluminación, y qué se dice o qué se muestra.
-- Cómo mandar el material: agregarlo al álbum «Bujia» y pedir la ingesta. El enlace de Entrada va en el mensaje para que vea la carpeta después.
+- Cómo mandar el material: agregarlo al álbum «Bujia» y pedir la ingesta. El enlace de 00 Entrada va en el mensaje para que vea la carpeta después.
 
 Habla en español de México, de tú, como en el taller. El texto del guion que él va a decir en cámara puede llevar la puntuación normal. El texto de la publicación sigue la regla de redes, más abajo.
 
@@ -62,19 +64,18 @@ Dueño: bujiaprojectmusic@gmail.com. Se llega con esa cuenta o con una que tenga
 
 | Carpeta | Id | Uso |
 | --- | --- | --- |
-| [Bujia Video](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0) | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` | Raíz. Ya existe. No crees otra. |
-| [Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | Clips crudos. Hoy se llama `00 Entrada`. |
-| [Salida](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h) | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` | Video terminado y ficha. |
+| [00 Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | Clips crudos. Bandeja de llegada. Antes, Bujia Video > Entrada. |
+| [40 Producido/Videos](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h) | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` | Video terminado y ficha. Antes, Salida. |
 
-Dentro de Entrada, y con el mismo nombre dentro de Salida, crea una carpeta por video:
+El árbol completo está en las [convenciones](../../../recursos/CONVENCIONES.md). Dentro de 00 Entrada, y con el mismo nombre dentro de 40 Producido/Videos, crea una carpeta por video:
 
 `AAAA-MM-DD - titulo-corto`
 
 Ejemplo: `2026-12-05 - reseña-pedal-fuzz`. La fecha es la del día de grabación. El título va en minúsculas, con guiones, corto, y con espacio solo alrededor del guion que separa la fecha. Si esa carpeta ya existe, reutilízala.
 
-Todos los videos de la carpeta de Entrada son material del video. Los clips pesados se quedan en Drive. El repositorio guarda reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [video/activos](../../../video/activos/).
+Todos los videos de la carpeta de 00 Entrada son material del video. Los clips pesados se quedan en Drive. El repositorio guarda reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [video/activos](../../../video/activos/).
 
-La ficha llena vive en la carpeta de Salida de ese video. La plantilla está en [video/plantillas/ficha-video.md](../../../video/plantillas/ficha-video.md).
+La ficha llena vive en la carpeta de 40 Producido/Videos de ese video. La plantilla está en [video/plantillas/ficha-video.md](../../../video/plantillas/ficha-video.md).
 
 ## Montaje
 
