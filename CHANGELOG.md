@@ -1,5 +1,10 @@
 # Historial
 
+## Identidad
+
+- Ricardo confirmó el 2026-12-07 la paleta oficial (negro, crema, coral, amarillo y tres colores de apoyo) y las fuentes oficiales: Londrina Solid Black para titulares, Sedgwick Ave para el acento gestual y Courier Prime para datos. Quedaron en [identity/colors.md](identity/colors.md), [identity/typography.md](identity/typography.md) y, para scripts, en [brand.yaml](brand.yaml).
+- Los rótulos del logo ovalado y de los wordmarks quedaron registrados como dibujados a mano. Se midieron los colores del logo maestro.
+
 ## Carruseles
 
 - Se registró el carrusel aprobado «Por qué traer tu instrumento a Bujía te hace más guapo/a» en [social/carruseles/2026-12-04-bujia-te-hace-mas-guapo](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/README.md). Sigue pendiente de publicar.

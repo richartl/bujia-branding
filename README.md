@@ -8,6 +8,7 @@ Para empezar, coloca tus imágenes en [inbox](inbox/) o adjúntalas al agente y 
 | --- | --- |
 | [masters](masters/) | Originales de identidad reutilizables con aprobación explícita. |
 | [identity](identity/) | Registros de paleta, tipografía, estilo y personajes. |
+| [brand.yaml](brand.yaml) | Paleta, fuentes y formatos oficiales, para que un script los lea. |
 | [references](references/) | Referencias complementarias organizadas por tema, con fuente y derechos cuando se conozcan. |
 | [inbox](inbox/) | Archivos nuevos pendientes de clasificación. |
 | [drafts](drafts/) | Propuestas de identidad y modificaciones aún pendientes. |

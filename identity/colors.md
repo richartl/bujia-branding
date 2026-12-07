@@ -2,6 +2,28 @@
 
 Este registro reúne paletas por recurso. Cada paleta identifica su fuente, versión y uso. Agrega una sección por cada nuevo recurso y enlázala desde su ficha. La [guía visual](../BRAND_GUIDELINES.md#control-de-colores) define cómo elegir los colores para cada diseño.
 
+## Paleta oficial
+
+Versión `1.0.0`. Ricardo la eligió el 2026-12-07 a partir de la paleta del [carrusel «te hace más guapo»](#carrusel-te-hace-más-guapo). Es la paleta por defecto para piezas nuevas de redes, flyers y composiciones con texto. Los mismos valores están en [brand.yaml](../brand.yaml) para que un script los lea.
+
+| Papel | Color | HEX |
+| --- | --- | --- |
+| Fondo | Negro | `#000000` |
+| Texto | Crema | `#FFF2D5` |
+| Acento principal | Coral | `#F85050` |
+| Acento secundario | Amarillo | `#F8C418` |
+| Apoyo | Verde jade | `#48C283` |
+| Apoyo | Azul grisáceo | `#6386A7` |
+| Apoyo | Azul carbón | `#252A38` |
+
+El coral es el rojo de la marca fuera del logo y el amarillo `#F8C418` es su amarillo. Crema, coral y amarillo se leen sobre negro en cualquier tamaño (contraste 18.9, 6.3 y 12.9 a 1). Sobre coral o amarillo, el texto va en negro.
+
+Las paletas de abajo siguen vigentes para su pieza: usa «Jirafa en el taller» cuando el diseño parta de esa ilustración y «Fachada» para representar la fachada.
+
+## Logo ovalado
+
+Colores medidos el 2026-12-07 en el [PNG maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.png), de 500 × 500 px y sin perfil de color: rojo `#FF5757` en letras y contorno, crema `#FFFFCC` en el fondo del óvalo. Se contaron los píxeles totalmente opacos; esos dos colores suman 99 %. El logo conserva estos colores y no se recolorea con la paleta oficial.
+
 ## Jirafa en el taller
 
 Paleta de la ilustración humana, versión `1.0.0`. El propietario confirmó su registro como paleta de esta pieza.

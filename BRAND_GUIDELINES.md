@@ -4,7 +4,7 @@ La identidad gráfica pertenece a Bujía. El modelo es reemplazable y debe adapt
 
 Busca trazos orgánicos, colores planos, irregularidades naturales, ilustración artesanal y composiciones con carácter. Integra el nombre Bujía de forma natural y discreta cuando se solicite. Considera una o dos tintas cuando el medio lo requiera. Aprende el estilo específico de las maestras disponibles y evita aplicar un estilo punk genérico.
 
-Los registros de [color](identity/colors.md), [tipografía](identity/typography.md), [estilo](identity/visual-style.md) y [personajes](identity/characters.md) se completan con evidencia y confirmación del propietario. El [catálogo](CATALOG.md) documenta los recursos registrados. Quedan pendientes los logotipos, personajes, fuentes, paletas, códigos HEX y reglas específicas que aún carecen de confirmación.
+Los registros de [color](identity/colors.md), [tipografía](identity/typography.md), [estilo](identity/visual-style.md) y [personajes](identity/characters.md) se completan con evidencia y confirmación del propietario. El [catálogo](CATALOG.md) documenta los recursos registrados. La paleta oficial y las fuentes oficiales quedaron confirmadas el 2026-12-07 y también están en [brand.yaml](brand.yaml). Quedan pendientes los logotipos, personajes y reglas específicas que aún carecen de confirmación.
 
 ## Jerarquía de referencias visuales
 
@@ -41,6 +41,6 @@ Conserva los brillos, sombras y texturas que ya están en la fuente cuando el ca
 
 ## Control de colores
 
-Usa primero los colores de las maestras pertinentes. Mantén los rellenos planos y el número de tonos cuando corresponda. Para un cambio localizado, aplica el color autorizado únicamente al elemento indicado, conservando el trazo y los demás colores. Si el tono no está especificado, reutiliza uno pertinente de una referencia aprobada o presenta la elección como propuesta cuando haga falta. Registra los valores oficiales en [colores](identity/colors.md) después de confirmarlos con el propietario.
+Usa primero los colores de las maestras pertinentes y, para una pieza nueva sin maestra de origen, la [paleta oficial](identity/colors.md#paleta-oficial). Mantén los rellenos planos y el número de tonos cuando corresponda. Para un cambio localizado, aplica el color autorizado únicamente al elemento indicado, conservando el trazo y los demás colores. Si el tono no está especificado, reutiliza uno pertinente de una referencia aprobada o presenta la elección como propuesta cuando haga falta. Registra los valores oficiales en [colores](identity/colors.md) después de confirmarlos con el propietario.
 
 Consulta [protección de maestras](masters/README.md) y el [protocolo de edición](docs/IMAGE_EDITING.md) para aplicar estas reglas al preparar archivos.
