@@ -207,7 +207,7 @@
 
 ## Video
 
-Los clips y los videos terminados no se catalogan aquí. Viven en el Drive de bujiaprojectmusic@gmail.com, en la carpeta Bujia Video. El flujo está en [video/README.md](video/README.md).
+Los clips, las fotos y las piezas del Drive no se catalogan en esta tabla. Su ficha está en [recursos/catalogo.jsonl](recursos/catalogo.jsonl), según las [convenciones](recursos/CONVENCIONES.md). El flujo de video está en [video/README.md](video/README.md).
 
 Esta tabla queda para un activo chico de video (intro, cierre, sticker o textura) cuando el propietario apruebe un archivo liviano dentro del repositorio. Sin filas, el sitio no muestra la sección.
 

@@ -8,7 +8,7 @@ El tono de humor puede mirar un post de referencia, como el de La Bestia Radio (
 
 En un carrusel de humor solo entran fotos reales.
 
-- Material del taller, tomado del Drive de bujiaprojectmusic@gmail.com, o stock con licencia libre (Pexels, Unsplash u otra equivalente).
+- Material del taller, tomado del Drive de bujiaprojectmusic@gmail.com, o stock con licencia libre (Pexels, Unsplash u otra equivalente). Antes de elegir una foto del Drive, lee las [convenciones](../../../../recursos/CONVENCIONES.md) y el campo `uso` en [catalogo.jsonl](../../../../recursos/catalogo.jsonl).
 - En `FUENTES.md`, junto a la pieza, anota la URL de cada foto, el autor si la página lo da y la licencia.
 - No uses imagen generada ni ilustración que se vea hecha por IA. La primera versión de este carrusel se rechazó por eso.
 
@@ -54,7 +54,7 @@ El texto del caption va en `caption.txt`.
 
 ## Dónde se guarda y cuándo se publica
 
-1. La propuesta va al Drive de bujiaprojectmusic@gmail.com, en `Redes sociales/Por publicar/AAAA-MM-DD - título`, y a este repositorio con ficha y fila de catálogo.
+1. La propuesta nueva va al Drive de bujiaprojectmusic@gmail.com, en `40 Producido/Por publicar/AAAA-MM-DD_pieza_tema` (id `1Fdbk4fDIJ0siscmL0wpUYkEDZ7qcVddD`), y a este repositorio con ficha y fila de catálogo. El carrusel del 2026-12-04 sigue en la carpeta que ya tiene registrada.
 2. Se publica solo en Instagram, en `@bujiaprojectmusic`. Esa cuenta comparte sola a la Página de Facebook. No armes un post aparte de Facebook.
 3. Publicar exige el visto bueno explícito de Ricardo sobre la vista previa final. Guardar la pieza o marcarla aprobada en el catálogo no es ese visto bueno.
 

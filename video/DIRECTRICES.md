@@ -10,19 +10,20 @@ Las carpetas son de **bujiaprojectmusic@gmail.com** (Bujia Project Music). No se
 
 | Carpeta | Id | Enlace |
 | --- | --- | --- |
-| Bujia Video (raíz) | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` | [Abrir](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0) |
-| Entrada (clips crudos) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | [Abrir](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) |
-| Salida (videos terminados y fichas) | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` | [Abrir](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h) |
+| 00 Entrada (clips crudos) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` | [Abrir](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) |
+| 40 Producido/Videos (videos terminados y fichas) | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` | [Abrir](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h) |
 
-Dentro de Entrada va una carpeta por video. Dentro de Salida va otra con el mismo nombre:
+Antes se llamaban Entrada y Salida, dentro de Bujia Video. El id no cambió. El árbol completo está en las [convenciones](../recursos/CONVENCIONES.md).
+
+Dentro de 00 Entrada va una carpeta por video. Dentro de 40 Producido/Videos va otra con el mismo nombre:
 
 `AAAA-MM-DD - titulo-corto`
 
 Ejemplo: `2026-12-05 - reseña-pedal-fuzz`.
 
-El agente crea esa carpeta y le manda el enlace a Ricardo. Ricardo agrega los clips al álbum de Fotos «Bujia»; el paso a Entrada está en [INGESTA.md](INGESTA.md). Todos los videos de la carpeta se pueden usar. Los clips pesados no entran al repositorio de GitHub. Aquí solo viven reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [activos](activos/).
+El agente crea esa carpeta y le manda el enlace a Ricardo. Ricardo agrega los clips al álbum de Fotos «Bujia»; el paso a 00 Entrada está en [INGESTA.md](INGESTA.md). Todos los videos de la carpeta se pueden usar. Los clips pesados no entran al repositorio de GitHub. Aquí solo viven reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [activos](activos/).
 
-Antes de cualquier trabajo de video, el agente comprueba que su conector de Drive abre Entrada y Salida por id, que son de bujiaprojectmusic@gmail.com, y que puede buscar, crear carpetas, leer y subir. Si no, le pide a Ricardo que comparta la carpeta o conecte esa cuenta y se detiene. El detalle está en la [skill](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music).
+Antes de cualquier trabajo de video, el agente comprueba que su conector de Drive abre 00 Entrada y 40 Producido/Videos por id, que son de bujiaprojectmusic@gmail.com, y que puede buscar, crear carpetas, leer y subir. Si no, le pide a Ricardo que comparta la carpeta o conecte esa cuenta y se detiene. El detalle está en la [skill](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music).
 
 ## Antes de grabar
 

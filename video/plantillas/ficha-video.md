@@ -1,10 +1,10 @@
 # Ficha de video
 
-Una ficha por video. Se llena y se sube como texto a la carpeta de Salida de ese video en Drive. El mp4 no se guarda en el repositorio. Plantilla vacía: los campos se completan con lo que sí se hizo.
+Una ficha por video. Se llena y se sube como texto a la carpeta de ese video en 40 Producido/Videos. El mp4 no se guarda en el repositorio. Plantilla vacía: los campos se completan con lo que sí se hizo.
 
 - Fecha y carpeta: `AAAA-MM-DD - titulo-corto`
-- Entrada: enlace e id de la carpeta de ese video
-- Salida: enlace e id de la carpeta de ese video
+- 00 Entrada: enlace e id de la carpeta de ese video
+- 40 Producido/Videos: enlace e id de la carpeta de ese video
 - Guion: enlace de Notion, o «en el chat» si Notion no estaba
 - Duración elegida y motivo: 60 s, o más, hasta 3 min
 - Duración del export:

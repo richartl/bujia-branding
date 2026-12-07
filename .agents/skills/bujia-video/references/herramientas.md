@@ -6,48 +6,47 @@ No llames a un conector para probarlo ni gastes créditos sin un video concreto.
 
 ## Google Drive
 
-Dueño fijo: **bujiaprojectmusic@gmail.com** (Bujia Project Music). Todo el material de video vive en sus carpetas. Se llega con el conector de esa cuenta o con el de una cuenta que tenga las carpetas compartidas como editor, como la personal de Ricardo. Si la sesión no abre Entrada y Salida por id, sigue el [paso 0](../SKILL.md#paso-0-drive-de-bujía-project-music) y detente el trabajo de video.
+Dueño fijo: **bujiaprojectmusic@gmail.com** (Bujia Project Music). Todo el material de video vive en sus carpetas. Se llega con el conector de esa cuenta o con el de una cuenta que tenga las carpetas compartidas como editor, como la personal de Ricardo. Si la sesión no abre 00 Entrada y 40 Producido/Videos por id, sigue el [paso 0](../SKILL.md#paso-0-drive-de-bujía-project-music) y detente el trabajo de video. El árbol está en las [convenciones](../../../../recursos/CONVENCIONES.md).
 
 | Pieza | Nombre | Id |
 | --- | --- | --- |
-| Raíz | Bujia Video | `1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0` |
-| Clips crudos | Entrada (hoy `00 Entrada`) | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` |
-| Terminados y fichas | Salida | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` |
+| Clips crudos | 00 Entrada | `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ` |
+| Terminados y fichas | 40 Producido/Videos | `15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h` |
 
-Enlaces: [raíz](https://drive.google.com/drive/folders/1BQAuG7U86SzXXihmfnFIvij7nt9ofkz0), [Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ), [Salida](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h).
+Enlaces: [00 Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ), [40 Producido/Videos](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h). Antes se llamaban Entrada y Salida.
 
-La carpeta de cada video se crea **dentro** de Entrada y, al cerrar, con el mismo nombre dentro de Salida: `AAAA-MM-DD - titulo-corto`. Esas dos carpetas padre ya existen. No crees otra raíz ni otra Entrada.
+La carpeta de cada video se crea **dentro** de 00 Entrada y, al cerrar, con el mismo nombre dentro de 40 Producido/Videos: `AAAA-MM-DD - titulo-corto`. Esas dos carpetas padre ya existen. No crees otra 00 Entrada.
 
 | Función | En el conector de Drive |
 | --- | --- |
 | Buscar | `search` o `search_files` |
 | Listar una carpeta | `list_folder` con el id de arriba |
 | Ver nombre y dueño | `get_file_metadata` |
-| Crear la carpeta del video | `create_folder` con `parentId` de Entrada o de Salida |
+| Crear la carpeta del video | `create_folder` con `parentId` de 00 Entrada o de 40 Producido/Videos |
 | Leer un archivo | `read_file`, `download_file` o `download_file_content` |
 | Subir texto o un binario chico | `create_file` |
 
-El paso 0 abre Entrada y Salida por id y confirma que el dueño es bujiaprojectmusic@gmail.com. Con eso basta para saber que el conector llega. No crees una carpeta de prueba.
+El paso 0 abre 00 Entrada y 40 Producido/Videos por id y confirma que el dueño es bujiaprojectmusic@gmail.com. Con eso basta para saber que el conector llega. No crees una carpeta de prueba.
 
-Una cuenta con la carpeta compartida puede no ver la raíz `Bujia Video`. No hace falta: trabaja con los ids de Entrada y Salida. Lo que esa cuenta crea adentro queda en la carpeta del taller, con esa cuenta como dueña del archivo.
+Una cuenta con la carpeta compartida puede no ver el resto del árbol. No hace falta: trabaja con los ids de 00 Entrada y 40 Producido/Videos. Lo que esa cuenta crea adentro queda en la carpeta del taller, con esa cuenta como dueña del archivo.
 
-No uses para Bujía Video una carpeta que no sea de bujiaprojectmusic@gmail.com, aunque se llame igual.
+No uses para el video una carpeta que no sea de bujiaprojectmusic@gmail.com, aunque se llame igual.
 
 ### Tamaño
 
-`create_file` acepta el binario en base64 con un tope de 1 000 000 caracteres (alrededor de 750 KB). Un clip de iPhone no entra por ahí. Ricardo lo sube desde el celular a la carpeta de Entrada. Un video ya editado en 1080 × 1920 casi nunca entra por ese tope.
+`create_file` acepta el binario en base64 con un tope de 1 000 000 caracteres (alrededor de 750 KB). Un clip de iPhone no entra por ahí. Ricardo lo sube desde el celular a la carpeta de 00 Entrada. Un video ya editado en 1080 × 1920 casi nunca entra por ese tope.
 
 Cuando el archivo no quepa:
 
-- La ficha, que es texto, sí se sube a la carpeta de Salida.
+- La ficha, que es texto, sí se sube a 40 Producido/Videos.
 - El video terminado se queda en el enlace de exportación del editor. Ese enlace se pega en la ficha y se le manda a Ricardo.
 - No guardes el mp4 en el repositorio y no cambies de cuenta de Drive para intentar subirlo.
 
-Leer también tiene techo. El conector de Google Drive de Claude rechaza la descarga de un archivo de más de 10 MB (visto el 2026-12-07 con un clip de 16 MB), así que un clip de iPhone casi nunca baja por ahí. Otros conectores pueden tener otro tope: prueba con el clip más chico y no insistas si lo rechaza. Lista la carpeta, lee los que sí quepan y, para el resto, pasa el enlace de Drive al conector de OpusClip. Si ese conector rechaza el archivo porque es privado, dilo y pídele a Ricardo una de estas dos cosas: acceso de lectura a **ese** archivo, o el camino de subida que el plan de OpusClip permita. No hagas pública la carpeta Bujia Video.
+Leer también tiene techo. El conector de Google Drive de Claude rechaza la descarga de un archivo de más de 10 MB (visto el 2026-12-07 con un clip de 16 MB), así que un clip de iPhone casi nunca baja por ahí. Otros conectores pueden tener otro tope: prueba con el clip más chico y no insistas si lo rechaza. Lista la carpeta, lee los que sí quepan y, para el resto, pasa el enlace de Drive al conector de OpusClip. Si ese conector rechaza el archivo porque es privado, dilo y pídele a Ricardo una de estas dos cosas: acceso de lectura a **ese** archivo, o el camino de subida que el plan de OpusClip permita. No hagas públicas 00 Entrada ni 40 Producido/Videos.
 
 ## Álbum Bujia en iCloud
 
-Función: traer los clips nuevos del álbum de Fotos «Bujia» a Entrada cuando Ricardo lo pide. El orden está en [video/INGESTA.md](../../../../video/INGESTA.md).
+Función: traer los clips nuevos del álbum de Fotos «Bujia» a 00 Entrada cuando Ricardo lo pide. El orden está en [video/INGESTA.md](../../../../video/INGESTA.md) y los scripts en [video/ingesta](../../../../video/ingesta/README.md).
 
 | Función | Dónde |
 | --- | --- |
@@ -157,7 +156,7 @@ Subtítulos: un SRT o ASS con los colores de la paleta. En ASS el color va en or
 
 La transcripción local (por ejemplo whisper, si está instalado) sirve para marcar muletillas y tiempos. Si no hay transcriptor, corta con lo que puedas oír y escribe en la ficha que la pasada de muletillas quedó sin transcripción.
 
-Los archivos intermedios se quedan fuera del repositorio. Bórralos de la máquina de trabajo cuando la copia útil ya esté en Salida o en el enlace de exportación.
+Los archivos intermedios se quedan fuera del repositorio. Bórralos de la máquina de trabajo cuando la copia útil ya esté en 40 Producido/Videos o en el enlace de exportación.
 
 ## Notion
 

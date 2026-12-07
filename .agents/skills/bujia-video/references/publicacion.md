@@ -53,6 +53,6 @@ Revisa el texto en voz alta. Si suena a anuncio, a comunicado o a plantilla de r
 
 ## Ficha
 
-Al pasar a vista previa, llena la [ficha](../../../../video/plantillas/ficha-video.md) y súbela como texto a la carpeta de Salida de ese video. Anota la herramienta, la duración, los derechos de la música y el texto de redes. Cuando Ricardo dé el visto bueno, agrega la frase y la fecha. Cuando publiques, agrega la red y el enlace de la publicación.
+Al pasar a vista previa, llena la [ficha](../../../../video/plantillas/ficha-video.md) y súbela como texto a la carpeta de ese video en 40 Producido/Videos. Anota la herramienta, la duración, los derechos de la música y el texto de redes. Cuando Ricardo dé el visto bueno, agrega la frase y la fecha. Cuando publiques, agrega la red y el enlace de la publicación.
 
 La ficha no reemplaza el video. El mp4 no entra al repositorio.

@@ -21,6 +21,7 @@ Para empezar, coloca tus imágenes en [inbox](inbox/) o adjúntalas al agente y 
 | [templates](templates/) | Fichas de maestras, variantes y diseños. |
 | [.agents/skills](.agents/skills/) | Protocolo especializado portable: imagen y video. |
 | [video](video/) | Directrices, plantillas y flujo de videos cortos. Los clips viven en Drive. |
+| [recursos](recursos/CONVENCIONES.md) | Convenciones, catálogo e ids del Drive de bujiaprojectmusic. Sin binarios. |
 | [social](social/) | Carruseles y piezas de redes. La copia de trabajo también está en Drive. |
 
 Consulta el [catálogo](CATALOG.md), la [guía visual](BRAND_GUIDELINES.md) y el [historial documental](CHANGELOG.md). Los agentes comienzan por [AGENTS.md](AGENTS.md).
@@ -31,9 +32,13 @@ Las referencias se agrupan por cultura punk, ilustración, serigrafía, fanzines
 
 Los carruseles aprobados viven en [social/carruseles](social/carruseles/). Las reglas para armar uno nuevo están en la [skill de branding](.agents/skills/bujia-branding/references/carruseles.md). Se publican en Instagram solo con el visto bueno de Ricardo.
 
+## Recursos en Drive
+
+Fotos, videos, ilustraciones, referencias y piezas terminadas viven en el Drive de bujiaprojectmusic@gmail.com. Aquí están las [convenciones](recursos/CONVENCIONES.md), el [catálogo](recursos/catalogo.jsonl) y los [ids de carpeta](recursos/folder_ids.json). Esos binarios no se agregan al repositorio. Antes de elegir material, un agente lee las convenciones.
+
 ## Videos
 
-Los clips y los videos terminados viven en el Drive de bujiaprojectmusic@gmail.com, carpeta Bujia Video. Este repositorio guarda las reglas y las plantillas. El flujo está en [video/README.md](video/README.md) y la skill en [.agents/skills/bujia-video/SKILL.md](.agents/skills/bujia-video/SKILL.md).
+Los clips llegan a [00 Entrada](https://drive.google.com/drive/folders/1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ) y los videos terminados quedan en [40 Producido/Videos](https://drive.google.com/drive/folders/15SBXfSzoYQUTGFSryT4cIoCKa9PZOD1h). Este repositorio guarda las reglas, las plantillas y los [scripts de ingesta](video/ingesta/README.md). El flujo está en [video/README.md](video/README.md) y la skill en [.agents/skills/bujia-video/SKILL.md](.agents/skills/bujia-video/SKILL.md).
 
 ## Catálogo visual
 

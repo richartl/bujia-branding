@@ -10,7 +10,7 @@ Copia para llenar. Las instrucciones están en la [referencia de la skill](../..
 
 **Álbum:** Bujia
 
-**Carpeta de Entrada:** enlace, después de la ingesta
+**Carpeta en 00 Entrada:** enlace, después de la ingesta
 
 ## Gancho (0–3 s)
 
@@ -41,4 +41,4 @@ Copia para llenar. Las instrucciones están en la [referencia de la skill](../..
 
 1. Agrega todos los videos de la toma al álbum de Fotos «Bujia», también los que salieron mal.
 2. Cuando el iPhone los haya subido a iCloud, pide: «sube los clips de Bujia, título: titulo-corto».
-3. Revisa el enlace de Entrada que te regrese el asistente.
+3. Revisa el enlace de 00 Entrada que te regrese el asistente.

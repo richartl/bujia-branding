@@ -1,5 +1,11 @@
 # Historial
 
+## Recursos del Drive
+
+- Se añadieron las [convenciones](recursos/CONVENCIONES.md), el [catálogo](recursos/catalogo.jsonl) (529 fichas) y los [ids de carpeta](recursos/folder_ids.json). Las fotos, los videos y las ilustraciones siguen en el Drive de bujiaprojectmusic@gmail.com.
+- La ingesta deja los clips en 00 Entrada. Un archivo nuevo se reconoce por nombre y tamaño en el registro, así se puede mover sin volver a bajarlo. Al clasificarse pasa a `10 Material/AAAA/MM`. El video terminado va a 40 Producido/Videos. Los ids no cambiaron.
+- Los scripts de esa corrida están en [video/ingesta](video/ingesta/README.md). No se versionan `config.env`, `rclone.conf`, cookies, `state/` ni `logs/`.
+
 ## Identidad
 
 - Ricardo confirmó el 2026-12-07 la paleta oficial (negro, crema, coral, amarillo y tres colores de apoyo) y las fuentes oficiales: Londrina Solid Black para titulares, Sedgwick Ave para el acento gestual y Courier Prime para datos. Quedaron en [identity/colors.md](identity/colors.md), [identity/typography.md](identity/typography.md) y, para scripts, en [brand.yaml](brand.yaml).
