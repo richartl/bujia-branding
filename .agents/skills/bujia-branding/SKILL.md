@@ -27,7 +27,7 @@ Para cualquier diseño de fachada, consulta la [regla de fachada actual](../../.
 
 ## Carruseles
 
-Cuando Ricardo pida un carrusel, unos slides o un post de varias imágenes, sigue la [guía](../../../social/carrusel/GUIA.md): entrevista corta, cuántos slides, plan para su visto bueno y recién entonces el render. El tono de salida es humor; si el post es informativo, le ayudas a ordenar los puntos sin inventar datos ni precios.
+Cuando Ricardo pida un carrusel, unos slides, una story, un reel o un post, sigue la [guía](../../../social/carrusel/GUIA.md): entrevista corta, ficha en Notion en cuanto termina, y guion, slides o publicación solo cuando él acepte pasar de etapa. El tono de salida del carrusel es humor; si el post es informativo, le ayudas a ordenar los puntos sin inventar datos ni precios.
 
 Las reglas aprendidas en el carrusel «te hace más guapo/a» están en [references/carruseles.md](references/carruseles.md). Fotos reales del catálogo del Drive, sin stickers ni jirafa salvo que Ricardo los pida, el chiste o el punto en la propia foto, y publicación solo en Instagram con su visto bueno sobre la vista previa final. Para armar los slides (humor, informativo o un aviso del taller) con las fuentes, los colores y el logo exactos, usa la [herramienta de piezas de redes](../../../social/herramientas/README.md).
 

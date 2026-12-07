@@ -21,6 +21,7 @@
 - La [guía](social/carrusel/GUIA.md) es el paso a paso para un carrusel nuevo: entrevista, cuántos slides, plan para Ricardo y render. Cubre humor e informativo.
 - Se añadió la plantilla `carrusel-informativo` (1080 × 1350, de 3 a 10 slides) junto a `carrusel-humor`. Un YAML arma portada, idea, paso numerado, mito y cierre. `carrusel-humor` ya aceptaba de 2 a 10 slides; el plan de 5 slides en `ejemplo-excusas` lo deja a la vista, y el cierre puede llevar el sitio si la pieza lo escribe.
 - `contacto.sitio` en [brand.yaml](brand.yaml) es `bujiaprojectmusic.com`.
+- La guía ahora deja el carrusel (y una story, un reel o un post simple) en [💡 Ideas de carruseles y posts](https://app.notion.com/p/42f68c09dbee8101bd56c6641f79be8e). Cada cambio de etapa se le pregunta a Ricardo.
 
 ## Carruseles
 
