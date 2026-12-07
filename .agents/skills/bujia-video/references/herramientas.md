@@ -153,7 +153,7 @@ ffmpeg -loop 1 -i masters/logo/bujia-oval-logo-v1.0.0-red-cream.png -f lavfi -t 
 
 Música por debajo de la voz: baja el volumen de la pista (empieza alrededor de `volume=0.12`) y recórtala a la duración del montaje. Escucha el resultado. Si la voz deja de entenderse, bájala más.
 
-Subtítulos: un SRT o ASS con los colores de la paleta. En ASS el color va en orden azul-verde-rojo. Crema `#FFF2D5` se escribe `&H00D5F2FF`. Amarillo `#E2D344` se escribe `&H0044D3E2`. Revisa un cuadro exportado, no solo el código.
+Subtítulos: un SRT o ASS con los colores de la paleta. En ASS el color va en orden azul-verde-rojo. Crema `#FFF2D5` se escribe `&H00D5F2FF`. Amarillo `#F8C418` se escribe `&H0018C4F8`. Coral `#F85050` se escribe `&H005050F8`. Revisa un cuadro exportado, no solo el código.
 
 La transcripción local (por ejemplo whisper, si está instalado) sirve para marcar muletillas y tiempos. Si no hay transcriptor, corta con lo que puedas oír y escribe en la ficha que la pasada de muletillas quedó sin transcripción.
 

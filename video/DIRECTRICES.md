@@ -56,7 +56,7 @@ Se usan los recursos que ya están en el repositorio:
 
 - El [logo ovalado maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md), al cierre, sobre negro o crema.
 - La jirafa del taller, la de la [ilustración humana](../drafts/scenes/giraffe-workshop-illustration-v1.0.0-sound-loud-set-proud.md) y las versiones del [catálogo](../CATALOG.md#personajes). Ricardo la nombra como la jirafa mecánica punk del taller. El video usa ese dibujo, no uno nuevo.
-- Las paletas de [identity/colors.md](../identity/colors.md). Para subtítulos: texto crema `#FFF2D5`, palabra clave en amarillo `#E2D344` o rojo `#BC3134`. Sobre un fondo claro, texto negro `#000000`.
+- Las paletas de [identity/colors.md](../identity/colors.md). Para subtítulos: texto crema `#FFF2D5`, palabra clave en amarillo `#F8C418` o coral `#F85050`, de la paleta oficial. Sobre un fondo claro, texto negro `#000000`.
 - La rotulación descrita en [identity/typography.md](../identity/typography.md). Los archivos de fuente siguen por confirmar. Si el editor no tiene esa letra, se elige la menos corporativa y se anota en la ficha.
 - Texturas de stencil, cartel, fotocopia y cinta, tomadas de las referencias del repositorio (paredes de stickers en [references/punk](../references/punk/), serigrafía y fanzine de la [guía visual](../BRAND_GUIDELINES.md)). No se genera una textura nueva para tapar el video.
 
