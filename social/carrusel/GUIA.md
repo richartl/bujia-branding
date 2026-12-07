@@ -12,6 +12,19 @@ Lo que ya existe y no se reescribe:
 - Paleta, fuentes y contacto salen de [brand.yaml](../../brand.yaml). Las fuentes están en [identity/fonts](../../identity/fonts).
 - Las fotos se eligen en el [catálogo del Drive](../../recursos/catalogo.jsonl), con las [convenciones](../../recursos/CONVENCIONES.md).
 
+## Etapas en Notion
+
+Este orden no se salta. Cada cambio de etapa se le pregunta a Ricardo antes de hacerlo. La ficha, al crearse, nace en `💡 Idea`.
+
+La base es [💡 Ideas de carruseles y posts](https://app.notion.com/p/42f68c09dbee8101bd56c6641f79be8e). El mismo recorrido vale para una story, un reel o un post simple: cambia `Formato` (`Carrusel`, `Story`, `Reel/Video`, `Post simple`). Si Notion no está conectado, se lo dices y no sigues como si la ficha existiera.
+
+1. **Entrevista.** La sección de abajo.
+2. **Guardar la idea enseguida**, con la plantilla «Plantilla de idea». `Etapa`: `💡 Idea`. El título va en `Idea`. De la entrevista salen `Formato`, `Tono` (`Humor`, `Informativo` o `Mixto`), `Objetivo` (el más cercano: `Atraer clientes`, `Promo servicio`, `Educar`, `Comunidad/fanzine`, `Venta`), `Puntos clave`, `Fotos necesarias` y `Fecha idea` (ese día). `Slides` se llena si el número ya está claro. `Publicar el` y `Link pieza` se quedan vacíos hasta que él los diga. El cuerpo conserva los encabezados de la plantilla: Entrevista, Guion slide por slide, Caption y hashtags, Notas. Las respuestas van en Entrevista.
+3. **Preguntas si el guion se escribe ahora o se queda anotado.** Si después, sigue en `💡 Idea`. Si ahora, pasas a `✍️ Guion en desarrollo`.
+4. **El guion se arma con él** y se escribe en Guion slide por slide (la tabla de la sección 3) y en Caption y hashtags. Cuando lo aprueba, `Etapa` pasa a `✅ Guion listo` y `Slides` queda con el número.
+5. **Preguntas si se arman los slides ahora.** Si sí, renderizas, le enseñas la vista previa y pones `🎨 Slides armados`. `Link pieza` es esa vista previa o el PR. Si no, se queda en `✅ Guion listo`.
+6. **Publicar solo en Instagram**, y solo con su visto bueno explícito sobre esa vista previa. Entonces `Etapa` pasa a `📣 Publicado` y `Link pieza` apunta al post. Si deja caer la idea, `🗄️ Descartada`.
+
 ## 1. Entrevista
 
 Pregunta poco en cada mensaje. Máximo seis preguntas en todo el encargo. No las sueltes de una vez y no pases a los slides si aún no sabes el tono.
@@ -186,7 +199,7 @@ Van en `caption.txt`. El comando los revisa.
 
 Solo en Instagram, en `@bujiaprojectmusic`. Esa cuenta comparte sola a la Página de Facebook. No armes un post de Facebook.
 
-Hace falta el visto bueno explícito de Ricardo sobre la vista previa final (los JPG). Aprobar el plan, guardar la pieza o marcarla en el catálogo no es ese visto bueno. La herramienta no publica.
+Hace falta el visto bueno explícito de Ricardo sobre la vista previa final (los JPG). Aprobar el plan, guardar la pieza o marcarla en el catálogo no es ese visto bueno. Ese visto bueno es el que pasa la ficha a `📣 Publicado`. La herramienta no publica.
 
 Cuando él acepta la vista previa, la pieza va al Drive en `40 Producido/Por publicar/AAAA-MM-DD_pieza_tema`. El detalle y el id de carpeta están en [references/carruseles.md](../../.agents/skills/bujia-branding/references/carruseles.md). Publicar en Instagram sigue siendo otro sí.
 
