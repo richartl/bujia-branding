@@ -1,0 +1,61 @@
+nombre: carrusel-informativo
+descripcion: Carrusel informativo para Instagram, de 3 a 10 slides (lo habitual es 5 a 8). Misma marca que el de humor, con bloques de texto legibles, pasos numerados y un cierre con WhatsApp, taller y sitio. Un solo YAML arma todo el carrusel. Paso a paso en social/carrusel/GUIA.md.
+ancho: 1080
+alto: 1350
+min_slides: 3
+max_slides: 10
+estilo: estilo.css
+tipos:
+  portada:
+    descripcion: Gancho. Etiqueta, título, bajada legible y el logo. La foto es opcional; sin foto queda el fondo de la marca con una franja amarilla.
+    archivo: portada.html
+    campos:
+      etiqueta: {tipo: texto, por_defecto: "Del taller", max: 18}
+      titulo: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      bajada: {tipo: rico, requerido: true, descripcion: "Una o dos frases. Se leen en Courier, no en mayúsculas"}
+      foto: {tipo: foto, descripcion: "Ruta o {ruta, enfoque}. Tiene que ilustrar el gancho"}
+      marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: coral}
+  idea:
+    descripcion: Una sola idea, para el problema o un tip que no es un paso. Etiqueta, título, bloque de texto y foto opcional.
+    archivo: idea.html
+    campos:
+      etiqueta: {tipo: texto, requerido: true, max: 18, descripcion: "El problema, Tip, Ojo"}
+      titulo: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      texto: {tipo: rico, requerido: true, descripcion: "El párrafo que se lee. Una idea"}
+      foto: {tipo: foto, descripcion: "Ruta o {ruta, enfoque}"}
+      marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: jade}
+  paso:
+    descripcion: Un paso numerado. El número lo escribes tú (1, 2, 3), porque el paso no siempre es el tercer slide.
+    archivo: paso.html
+    campos:
+      etiqueta: {tipo: texto, por_defecto: "Paso", max: 18}
+      numero: {tipo: texto, requerido: true, max: 2, descripcion: "1, 2, 3…"}
+      titulo: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      texto: {tipo: rico, requerido: true}
+      foto: {tipo: foto, descripcion: "Ruta o {ruta, enfoque}. Tiene que mostrar ese paso"}
+      marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: jade}
+  mito:
+    descripcion: Dos bloques, «Se dice» y «En el taller». Sin mito que Ricardo haya dicho, no uses este slide para rellenar.
+    archivo: mito.html
+    campos:
+      etiqueta: {tipo: texto, por_defecto: "El mito", max: 18}
+      rotulo_mito: {tipo: texto, por_defecto: "Se dice", max: 18}
+      mito: {tipo: rico, requerido: true, descripcion: "Lo que la gente cree"}
+      rotulo_taller: {tipo: texto, por_defecto: "En el taller", max: 18}
+      taller: {tipo: rico, requerido: true, descripcion: "Lo que sí pasa en el taller"}
+      foto: {tipo: foto, descripcion: "Opcional. Solo si la foto enseña el proceso"}
+      marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: amarillo}
+  cierre:
+    descripcion: Llamado, WhatsApp, dirección, sitio y cuenta. Los datos salen de brand.yaml si no los escribes.
+    archivo: cierre.html
+    campos:
+      etiqueta: {tipo: texto, por_defecto: "Te esperamos", max: 18}
+      titulo: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      texto: {tipo: rico, descripcion: "Una frase más. Sin precio si Ricardo no lo dictó"}
+      foto: {tipo: foto, descripcion: "Fachada o equipo del taller actual"}
+      marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: coral}
+      llamado: {tipo: texto, por_defecto: "Agenda por WhatsApp"}
+      whatsapp: {tipo: texto, por_defecto: {contacto: whatsapp}}
+      direccion: {tipo: texto, por_defecto: {contacto: direccion}}
+      sitio: {tipo: texto, por_defecto: {contacto: sitio}}
+      cuenta: {tipo: texto, por_defecto: {contacto: instagram}}

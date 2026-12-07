@@ -2,15 +2,18 @@
 
 Complemento de [SKILL.md](../SKILL.md). Ricardo fijó estas reglas el 2026-12-04, después de cuatro vueltas del carrusel «te hace más guapo/a». El ejemplo aprobado está en [social/carruseles/2026-12-04-bujia-te-hace-mas-guapo](../../../../social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/README.md).
 
+El paso a paso para un carrusel nuevo (entrevista, cuántos slides, plan para su visto bueno, humor o informativo) está en [social/carrusel/GUIA.md](../../../../social/carrusel/GUIA.md). Esta página guarda lo aprendido en esa pieza.
+
 El tono de humor puede mirar un post de referencia, como el de La Bestia Radio (<https://www.instagram.com/p/De9-85rFZHr>). La referencia marca el tono. No se copia su composición ni su marca.
 
 ## Fotos reales
 
-En un carrusel de humor solo entran fotos reales.
+En un carrusel nuevo solo entran fotos reales del Drive de bujiaprojectmusic@gmail.com.
 
-- Material del taller, tomado del Drive de bujiaprojectmusic@gmail.com, o stock con licencia libre (Pexels, Unsplash u otra equivalente). Antes de elegir una foto del Drive, lee las [convenciones](../../../../recursos/CONVENCIONES.md) y el campo `uso` en [catalogo.jsonl](../../../../recursos/catalogo.jsonl).
-- En `FUENTES.md`, junto a la pieza, anota la URL de cada foto, el autor si la página lo da y la licencia.
+- Búscalas en [catalogo.jsonl](../../../../recursos/catalogo.jsonl). Revisa `uso` y, si viene, `licencia`. Qué valores sirven y cuándo parar está en la [guía](../../../../social/carrusel/GUIA.md). Antes de elegir, lee las [convenciones](../../../../recursos/CONVENCIONES.md).
+- En `FUENTES.md`, junto a la pieza, anota el id de Drive, la ruta, el `uso`, la `licencia` y el crédito.
 - No uses imagen generada ni ilustración que se vea hecha por IA. La primera versión de este carrusel se rechazó por eso.
+- El carrusel del 2026-12-04 usó stock de Pexels y así se queda, con las URL en su [FUENTES.md](../../../../social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/FUENTES.md). Ese stock no es el camino de un carrusel nuevo. Si el catálogo no tiene una foto que cargue el chiste o el punto, se lo dices a Ricardo y esperas.
 
 ## Sin stickers ni jirafa
 
@@ -23,11 +26,11 @@ La foto tiene que hacer gracia sola y responder al chiste de ese panel. Sirve un
 - «Bajo que suena a refri» o zumbido: una persona tapándose los oídos y gritando, con un rótulo «BZZZZ!» encima.
 - «Aura restaurada»: una señora con actitud de diva, mirando por encima de los lentes.
 
-Una foto genérica de producto o de instrumento en un panel de chiste se rechaza. Si el chiste pide una sola imagen grande en lugar de dos paneles, esa alternativa es válida: una foto graciosa por slide, con el texto en un solo recuadro.
+Una foto genérica de producto o de instrumento en un panel de chiste se rechaza. Si el chiste pide una sola imagen grande en lugar de dos paneles, esa alternativa es válida: una foto graciosa por slide, con el texto en un solo recuadro. En un carrusel informativo la foto no tiene que ser chiste: tiene que enseñar el punto de ese slide. El criterio está en la [guía](../../../../social/carrusel/GUIA.md).
 
 ## Estructura aprobada
 
-Cuatro slides de 1080 × 1350 px.
+Cuatro slides de 1080 × 1350 px. Ese conteo es el de esta pieza. Un carrusel nuevo trae los slides del plan: la plantilla de humor acepta de 2 a 10 y la informativa de 3 a 10. Lo habitual es 3 a 10, con el reparto de la [guía](../../../../social/carrusel/GUIA.md).
 
 - Encabezado: «POR QUÉ TRAER TU INSTRUMENTO A BUJÍA TE HACE MÁS GUAPO/A:». El [logo ovalado](../../../../masters/logo/bujia-oval-logo-v1.0.0-red-cream.png) va arriba a la derecha. En la portada el título puede ocupar el slide y el logo ir abajo, como en el ejemplo aprobado.
 - Slides de chiste: dos paneles. Cada panel junta un recuadro de texto y una foto. Marcos coral `#F85050` y verde jade `#48C283`, fondo negro, borde exterior amarillo `#F8C418`.
@@ -38,7 +41,7 @@ Esos HEX son los de la [paleta oficial](../../../../identity/colors.md#paleta-of
 
 ## Cómo se arma
 
-El texto, los marcos, los colores, las fuentes y el logo los compone la herramienta [social/herramientas](../../../../social/herramientas/README.md); no los dibujes con un generador de imágenes. Tú eliges las fotos reales y escribes un archivo de especificación (plantilla `carrusel-humor`, o `aviso` para un aviso del taller). Corre `validar` y luego `armar`, abre los JPG y revísalos como siempre antes de mostrárselos a Ricardo.
+El texto, los marcos, los colores, las fuentes y el logo los compone la herramienta [social/herramientas](../../../../social/herramientas/README.md); no los dibujes con un generador de imágenes. Tú eliges las fotos reales y escribes un archivo de especificación. Humor: plantilla `carrusel-humor`, con los slides que pida el plan. Informativo: `carrusel-informativo`. Un aviso de una sola imagen: `aviso`. Corre `validar` y luego `armar`, abre los JPG y revísalos como siempre antes de mostrárselos a Ricardo. El plan se le enseña antes de armar, como dice la [guía](../../../../social/carrusel/GUIA.md).
 
 ## Fotos del equipo
 

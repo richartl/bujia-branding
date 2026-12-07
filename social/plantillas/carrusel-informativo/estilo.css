@@ -1,0 +1,71 @@
+/* Carrusel informativo: mismos marcos y borde que el de humor, con texto que se lee.
+   Los colores salen de las variables que inyecta el CLI desde brand.yaml. No escribas HEX aquí. */
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--fondo);padding:52px 64px 48px;display:flex;flex-direction:column;gap:16px}
+.slide::after{content:"";position:absolute;inset:18px;border:14px solid var(--acento-secundario);border-radius:12px;pointer-events:none;z-index:20}
+.t{font-family:var(--fuente-titular);font-weight:900;text-transform:uppercase;line-height:.94;text-align:center;word-spacing:.04em;text-wrap:balance}
+.prosa[data-ajusta]{align-items:flex-start}
+.prosa .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;text-align:left;line-height:1.28;word-spacing:0;text-wrap:pretty}
+
+.cabeza{flex:0 0 118px;display:flex;justify-content:space-between;align-items:center}
+.etiqueta{width:520px;height:96px;background:var(--acento-principal);color:var(--fondo);transform:rotate(-2deg);justify-content:center;padding:0 16px;font-size:62px;border:5px solid var(--fondo);outline:5px solid var(--acento-principal)}
+.etiqueta .t{font-family:var(--fuente-gestual);font-weight:400;text-transform:none;line-height:1;white-space:nowrap}
+.cabeza .logo-pos{width:188px;flex:0 0 188px}
+
+.titulo{color:var(--texto);justify-content:center}
+.titulo .t{text-align:center}
+
+.portada .titulo{flex:0 0 300px;font-size:92px}
+.portada .bajada{flex:0 0 168px;font-size:40px;color:var(--texto);padding:0 8px}
+.portada .marco-foto{flex:1 1 0;min-height:260px}
+
+.idea .titulo{flex:0 0 176px;font-size:84px}
+.idea .prosa{flex:0 0 auto;max-height:420px;font-size:40px;color:var(--texto);padding:0 8px}
+.idea .prosa.sola{flex:1 1 auto;max-height:none;font-size:46px}
+.idea .prosa.sola[data-ajusta],.paso .prosa.sola[data-ajusta]{align-items:center}
+/* basis 0: la altura intrínseca de la foto no debe apretar el texto. */
+.idea .marco-foto{flex:1 1 0;min-height:260px}
+
+.fila-paso{flex:0 0 188px;display:flex;gap:22px;align-items:center}
+.num{flex:0 0 168px;width:168px;height:168px;background:var(--acento-secundario);color:var(--fondo);border-radius:8px;transform:rotate(-2.5deg);font-size:120px;justify-content:center}
+.num .t{color:var(--fondo)}
+.fila-paso .titulo{flex:1 1 auto;height:168px;font-size:68px}
+.fila-paso .titulo .t{text-align:left}
+.paso .prosa{flex:0 0 auto;max-height:360px;font-size:38px;color:var(--texto);padding:0 8px}
+.paso .prosa.sola{flex:1 1 auto;max-height:none;font-size:44px}
+.paso .marco-foto{flex:1 1 0;min-height:260px}
+
+.mito .bloque{flex:1 1 0;min-height:0}
+.bloque{border-radius:8px;padding:22px 28px 24px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.bloque-mito{background:var(--apoyo-azul-carbon);color:var(--texto);transform:rotate(-.6deg)}
+.bloque-taller{background:var(--acento-secundario);color:var(--fondo);transform:rotate(.6deg)}
+.rotulo-bloque{flex:0 0 72px;font-size:52px}
+.rotulo-bloque .t{font-family:var(--fuente-gestual);font-weight:400;text-transform:none;text-align:left;line-height:1;word-spacing:0}
+.bloque-mito .rotulo-bloque{color:var(--acento-secundario)}
+.bloque-taller .rotulo-bloque{color:var(--fondo)}
+.bloque .prosa{flex:1 1 0;min-height:0;font-size:40px;padding:0}
+.bloque .prosa[data-ajusta]{align-items:center}
+.bloque-mito .prosa{color:var(--texto)}
+.bloque-taller .prosa,.bloque-taller .prosa .t{color:var(--fondo)}
+.bloque-taller em{color:var(--acento-principal)}
+.mito .marco-foto{flex:0 0 220px;height:220px}
+
+.marco-foto{background:var(--marco);padding:12px;border-radius:8px;overflow:hidden;min-height:0}
+.foto-caja{width:100%;height:100%;overflow:hidden;border:6px solid var(--fondo);border-radius:6px;transform:rotate(-.4deg) scale(1.015)}
+.franja{margin-top:auto;flex:0 0 36px;background:var(--acento-secundario);border-radius:8px}
+
+.cierre .titulo{flex:0 0 150px;font-size:80px}
+.cierre .cierre-texto{flex:0 0 auto;max-height:150px;font-size:34px;color:var(--texto);padding:0 8px}
+.cierre .marco-foto{flex:1 1 0;min-height:180px}
+.hoja-cta{flex:0 0 auto;background:var(--acento-secundario);color:var(--fondo);border-radius:8px;padding:20px 26px 16px;display:flex;flex-direction:column;gap:10px;transform:rotate(.4deg)}
+.hoja-cta.llena{flex:1 1 auto;justify-content:center;gap:18px}
+.hoja-cta em{color:var(--acento-principal)}
+.llamado{flex:0 0 58px;font-size:46px;color:var(--fondo)}
+.llamado .t{text-align:left}
+.telefono{flex:0 0 84px;background:var(--fondo);color:var(--texto);border-radius:8px;padding:0 18px;font-size:60px}
+.meta{flex:0 0 64px;font-size:28px;color:var(--fondo)}
+.sitio-pill{flex:0 0 58px;align-self:flex-start;max-width:100%;background:var(--fondo);color:var(--texto);border-radius:8px;padding:0 16px;font-size:32px}
+.telefono .t,.meta .t,.sitio-pill .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;text-align:left;line-height:1.15;word-spacing:0;letter-spacing:-.02em}
+.telefono .t,.sitio-pill .t{color:var(--texto)}
+.meta .t{color:var(--fondo)}
+.cuenta{flex:0 0 40px;font-size:30px}
+.cuenta .t{text-align:right}

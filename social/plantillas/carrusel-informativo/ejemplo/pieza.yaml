@@ -1,0 +1,55 @@
+# Plan de muestra «señales de que tu guitarra necesita ajuste».
+# Las fotos son los marcadores planos de carrusel-humor/ejemplo/fotos (dicen FOTO).
+# Una pieza real cambia cada ruta por una foto del Drive, con uso y licencia revisados.
+# Entrecomilla los textos que llevan *resalte*.
+plantilla: carrusel-informativo
+slides:
+  - tipo: portada
+    etiqueta: "Del taller"
+    titulo: "Señales de que tu guitarra necesita un *ajuste*"
+    bajada: "Tres señales de que ya toca un ajuste, antes de echarle la culpa a las cuerdas."
+    foto: ../../carrusel-humor/ejemplo/fotos/vertical-1.jpg
+    marco: coral
+
+  - tipo: idea
+    etiqueta: "El problema"
+    titulo: "Suena, pero *pelea*"
+    texto: "Trastea en un tramo, se desafina al rato o la mano se cansa antes que la rola. eso ya es trabajo de ajuste, no de aguantarse."
+    foto: ../../carrusel-humor/ejemplo/fotos/horizontal-1.jpg
+    marco: jade
+
+  - tipo: paso
+    etiqueta: "Señal"
+    numero: "1"
+    titulo: "Trastea en *una* zona"
+    texto: "Si zumba en los primeros trastes o solo arriba, el mástil, un traste alto o la acción piden revisión. no es un estilo."
+    foto: ../../carrusel-humor/ejemplo/fotos/horizontal-2.jpg
+    marco: coral
+
+  - tipo: paso
+    etiqueta: "Señal"
+    numero: "2"
+    titulo: "No se queda *afinada*"
+    texto: "Cuerdas nuevas, bien estiradas, y aun así se va. conviene mirar cejuela, clavijas y octavación antes de culpar al puente."
+    foto: ../../carrusel-humor/ejemplo/fotos/vertical-1.jpg
+    marco: jade
+
+  - tipo: paso
+    etiqueta: "Señal"
+    numero: "3"
+    titulo: "La acción te *cansa*"
+    texto: "Si hay que apretar de más para que suene limpio, o las cuerdas quedan tan bajas que trastean, la altura ya no está a tu mano."
+    foto: ../../carrusel-humor/ejemplo/fotos/horizontal-1.jpg
+    marco: amarillo
+
+  - tipo: mito
+    mito: "Un ajuste es nada más bajar las cuerdas hasta que dejen de estorbar."
+    taller: "Se revisa el mástil, la cejuela, los trastes y la octavación. bajar a ciegas suele empeorar el trasteo."
+
+  - tipo: cierre
+    titulo: "Tráela y la *revisamos*"
+    texto: "El precio se cotiza en el taller, con el instrumento en la mano."
+    foto: ../../carrusel-humor/ejemplo/fotos/horizontal-2.jpg
+    marco: coral
+
+caption: caption.txt

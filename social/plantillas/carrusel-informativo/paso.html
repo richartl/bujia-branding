@@ -1,0 +1,12 @@
+<section class="slide paso">
+  <div class="cabeza">
+    <div class="etiqueta" data-ajusta data-campo="etiqueta" data-min="32"><div class="t">{{etiqueta}}</div></div>
+    <div class="logo-pos">{{logo_html}}</div>
+  </div>
+  <div class="fila-paso">
+    <div class="num" data-ajusta data-campo="numero" data-min="72"><div class="t">{{numero}}</div></div>
+    <div class="titulo" data-ajusta data-campo="titulo" data-min="36"><div class="t">{{titulo}}</div></div>
+  </div>
+  <div class="prosa{{^foto}} sola{{/foto}}" data-ajusta data-campo="texto" data-min="22"><div class="t">{{texto}}</div></div>
+  {{#foto}}<div class="marco-foto" style="--marco:var(--{{marco_var}})"><div class="foto-caja"><img class="foto" src="{{src}}" style="object-position:{{pos}}" alt=""></div></div>{{/foto}}
+</section>

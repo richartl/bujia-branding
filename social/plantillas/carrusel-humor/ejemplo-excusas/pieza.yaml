@@ -1,0 +1,31 @@
+# Plan de muestra de humor, 5 slides (la plantilla acepta de 2 a 10, no solo 4).
+# Las fotos son los marcadores planos de ejemplo/fotos (dicen FOTO), no fotos del taller.
+# Entrecomilla los textos que llevan *resalte*.
+plantilla: carrusel-humor
+encabezado: "Excusas para no traer tu guitarra al *taller*:"
+slides:
+  - tipo: portada
+    titulo: "Excusas para no traer tu guitarra al *taller*"
+    fotos: [../ejemplo/fotos/vertical-1.jpg, ../ejemplo/fotos/vertical-2.jpg]
+
+  - tipo: chiste-una-foto
+    texto: "Es que así me gusta, dice, mientras el traste cinco suena a *matraca*"
+    foto: ../ejemplo/fotos/horizontal-1.jpg
+    marco: coral
+
+  - tipo: chiste-dos-paneles
+    paneles:
+      - {texto: "La afinación inestable es mi *efecto* favorito", foto: ../ejemplo/fotos/horizontal-2.jpg, marco: coral}
+      - {texto: "Esos trastes planos le dan *personalidad*", foto: ../ejemplo/fotos/vertical-1.jpg, marco: jade, rotulo: "Plink!"}
+
+  - tipo: chiste-una-foto
+    texto: "Ya la voy a llevar, pero después del próximo *show*"
+    foto: {ruta: ../ejemplo/fotos/vertical-2.jpg, enfoque: arriba}
+    marco: amarillo
+
+  - tipo: cierre
+    punchline: "Tu guitarra no está vintage. está *pidiendo* servicio!"
+    fotos: [../ejemplo/fotos/horizontal-1.jpg, ../ejemplo/fotos/horizontal-2.jpg]
+    sitio: "bujiaprojectmusic.com"
+
+caption: caption.txt

@@ -50,3 +50,12 @@
 .cierre .cuenta{position:absolute;right:34px;top:624px;width:440px;height:44px;font-size:32px;color:var(--fondo)}
 .cierre .direccion .t,.cierre .cuenta .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;line-height:1.1;text-align:left}
 .cierre .cuenta .t{text-align:right}
+/* El sitio solo entra si la pieza lo escribe. El cierre sin sitio queda en las mismas posiciones. */
+.cierre.con-sitio .fotos{height:332px}
+.cierre.con-sitio .llamado{top:378px}
+.cierre.con-sitio .telefono{top:442px}
+.cierre.con-sitio .logo-pos{top:392px}
+.cierre.con-sitio .direccion{top:548px;height:72px}
+.cierre.con-sitio .cuenta{top:556px}
+.cierre .sitio{position:absolute;left:34px;top:632px;width:900px;height:48px;font-size:32px;color:var(--fondo)}
+.cierre .sitio .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;line-height:1;text-align:left}

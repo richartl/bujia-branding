@@ -16,6 +16,12 @@
 - Los carruseles y los subtítulos de video pasan a la paleta y las fuentes oficiales. El carrusel ya aprobado conserva Anton.
 - Los rótulos del logo ovalado y de los wordmarks quedaron registrados como dibujados a mano. Se midieron los colores del logo maestro.
 
+## Carruseles de humor e informativos
+
+- La [guía](social/carrusel/GUIA.md) es el paso a paso para un carrusel nuevo: entrevista, cuántos slides, plan para Ricardo y render. Cubre humor e informativo.
+- Se añadió la plantilla `carrusel-informativo` (1080 × 1350, de 3 a 10 slides) junto a `carrusel-humor`. Un YAML arma portada, idea, paso numerado, mito y cierre. `carrusel-humor` ya aceptaba de 2 a 10 slides; el plan de 5 slides en `ejemplo-excusas` lo deja a la vista, y el cierre puede llevar el sitio si la pieza lo escribe.
+- `contacto.sitio` en [brand.yaml](brand.yaml) es `bujiaprojectmusic.com`.
+
 ## Carruseles
 
 - Se registró el carrusel aprobado «Por qué traer tu instrumento a Bujía te hace más guapo/a» en [social/carruseles/2026-12-04-bujia-te-hace-mas-guapo](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/README.md). Sigue pendiente de publicar.

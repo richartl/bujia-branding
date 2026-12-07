@@ -1,6 +1,6 @@
 # Herramienta de piezas de redes
 
-`bujia_social.mjs` compone piezas de redes (1080 × 1350 px, JPG) con las fuentes, los colores y el logo exactos de la marca. Tú escribes un archivo de especificación chico con textos y rutas de fotos; el comando produce los JPG. La IA nunca dibuja texto ni logo. Las fotos siguen siendo reales y las elige el agente: la herramienta solo compone. Las reglas de los carruseles están en [references/carruseles.md](../../.agents/skills/bujia-branding/references/carruseles.md).
+`bujia_social.mjs` compone piezas de redes (1080 × 1350 px, JPG) con las fuentes, los colores y el logo exactos de la marca. Tú escribes un archivo de especificación chico con textos y rutas de fotos; el comando produce los JPG. La IA nunca dibuja texto ni logo. Las fotos siguen siendo reales y las elige el agente: la herramienta solo compone. El paso a paso del carrusel (entrevista, cuántos slides, plan) está en [social/carrusel/GUIA.md](../carrusel/GUIA.md). Las reglas aprendidas en el de humor están en [references/carruseles.md](../../.agents/skills/bujia-branding/references/carruseles.md).
 
 ## Requisitos
 
@@ -17,7 +17,16 @@ node $H armar pieza.yaml -o /ruta/salida            # slide-1.jpg, slide-2.jpg..
 node $H caption caption.txt                         # solo las reglas del pie de foto
 ```
 
-Saca los JPG fuera del repo o dentro de `social/`; si `-o` cae en otro lugar del repo, avisa. `armar` borra los `slide-N.jpg` viejos de esa carpeta. Ejemplos completos en [carrusel-humor/ejemplo](../plantillas/carrusel-humor/ejemplo/pieza.yaml) y [aviso/ejemplo](../plantillas/aviso/ejemplo/pieza.yaml).
+Saca los JPG fuera del repo o dentro de `social/`; si `-o` cae en otro lugar del repo, avisa. `armar` borra los `slide-N.jpg` viejos de esa carpeta. Ejemplos completos:
+
+```bash
+node $H armar social/plantillas/carrusel-humor/ejemplo/pieza.yaml -o /tmp/carrusel-guapo
+node $H armar social/plantillas/carrusel-humor/ejemplo-excusas/pieza.yaml -o /tmp/carrusel-excusas
+node $H armar social/plantillas/carrusel-informativo/ejemplo/pieza.yaml -o /tmp/carrusel-ajuste
+node $H armar social/plantillas/aviso/ejemplo/pieza.yaml -o /tmp/aviso
+```
+
+`carrusel-humor` acepta de 2 a 10 slides y `carrusel-informativo` de 3 a 10: el número no está fijo. El de humor en `ejemplo/` reproduce los 4 slides aprobados. `ejemplo-excusas/` es un plan de 5. Las fotos de esos ejemplos son marcadores planos, no fotos del taller.
 
 ## Especificación
 
@@ -36,7 +45,7 @@ caption: caption.txt
 - `*palabra*` resalta en amarillo. Entrecomilla el texto para que YAML no lea el asterisco como alias. Un asterisco suelto se escribe `\*`.
 - `enfoque` por foto: `arriba`, `centro`, `abajo`, `izquierda` o `derecha`. Las fotos se recortan para llenar su marco.
 - `marco`: `coral`, `jade`, `amarillo` o `azul`. Otro valor falla.
-- WhatsApp, dirección y cuenta salen de `contacto:` en [brand.yaml](../../brand.yaml) si no los escribes.
+- WhatsApp, dirección, sitio y cuenta salen de `contacto:` en [brand.yaml](../../brand.yaml) si no los escribes. En el cierre de `carrusel-humor` el sitio es opcional: sin ese campo, el slide queda como el carrusel aprobado. En `carrusel-informativo` el sitio entra siempre.
 
 ## Cómo evita errores
 
@@ -66,4 +75,4 @@ Tardan unos 5 segundos. Incluyen un render real con Chromium.
 
 - No elige ni retoca fotos, no genera imágenes y no publica.
 - No compone video; para eso está [video/herramientas](../../video/herramientas/README.md).
-- No arma historias de 1080 × 1920. Una historia de venta va con [story-venta](../plantillas/story-venta/README.md). No lleva `plantilla.yaml`, así este comando no la mezcla con `aviso` y `carrusel-humor`.
+- No arma historias de 1080 × 1920. Una historia de venta va con [story-venta](../plantillas/story-venta/README.md). No lleva `plantilla.yaml`, así este comando no la mezcla con `aviso`, `carrusel-humor` y `carrusel-informativo`.

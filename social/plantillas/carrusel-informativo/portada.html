@@ -1,0 +1,10 @@
+<section class="slide portada">
+  <div class="cabeza">
+    <div class="etiqueta" data-ajusta data-campo="etiqueta" data-min="32"><div class="t">{{etiqueta}}</div></div>
+    <div class="logo-pos">{{logo_html}}</div>
+  </div>
+  <div class="titulo" data-ajusta data-campo="titulo" data-min="48"><div class="t">{{titulo}}</div></div>
+  <div class="bajada prosa" data-ajusta data-campo="bajada" data-min="24"><div class="t">{{bajada}}</div></div>
+  {{#foto}}<div class="marco-foto" style="--marco:var(--{{marco_var}})"><div class="foto-caja"><img class="foto" src="{{src}}" style="object-position:{{pos}}" alt=""></div></div>{{/foto}}
+  {{^foto}}<div class="franja"></div>{{/foto}}
+</section>

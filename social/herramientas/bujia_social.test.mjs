@@ -14,6 +14,8 @@ import {
 const CLI = fileURLToPath(new URL('./bujia_social.mjs', import.meta.url));
 const MARCA = cargarMarca();
 const EJ_HUMOR = path.join(RAIZ, 'social/plantillas/carrusel-humor/ejemplo/pieza.yaml');
+const EJ_EXCUSAS = path.join(RAIZ, 'social/plantillas/carrusel-humor/ejemplo-excusas/pieza.yaml');
+const EJ_INFO = path.join(RAIZ, 'social/plantillas/carrusel-informativo/ejemplo/pieza.yaml');
 const EJ_AVISO = path.join(RAIZ, 'social/plantillas/aviso/ejemplo/pieza.yaml');
 const FOTOS = path.join(RAIZ, 'social/plantillas/carrusel-humor/ejemplo/fotos');
 const CAPTION_APROBADO = path.join(RAIZ, 'social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/caption.txt');
@@ -32,14 +34,14 @@ const errores = (yaml, nombre = 'p') => validarPieza(pieza(nombre, yaml)).errore
 // ---------------------------------------------------------------- plantillas
 
 test('las plantillas del repo cargan y sus HTML solo usan campos declarados', () => {
-  assert.deepEqual(listarPlantillas(), ['aviso', 'carrusel-humor']);
+  assert.deepEqual(listarPlantillas(), ['aviso', 'carrusel-humor', 'carrusel-informativo']);
   for (const n of listarPlantillas()) assert.ok(cargarPlantilla(n).tipos);
 });
 
 // ---------------------------------------------------------------- validación de la pieza
 
 test('los ejemplos del repo son válidos', () => {
-  for (const f of [EJ_HUMOR, EJ_AVISO]) {
+  for (const f of [EJ_HUMOR, EJ_EXCUSAS, EJ_INFO, EJ_AVISO]) {
     const r = validarPieza(f);
     assert.deepEqual(r.errores, [], f);
     assert.ok(r.plan);
@@ -115,6 +117,37 @@ test('YAML roto da un mensaje con pista', () => {
   assert.match(errores(`plantilla: aviso\nslides:\n  - {tipo: aviso, titulo: *hola*, dato: b}\n`), /no se puede leer.*entrecomilla/s);
 });
 
+test('carrusel-humor admite un número variable de slides', () => {
+  const golpe = `  - {tipo: chiste-una-foto, texto: "a", foto: ${foto()}}\n`;
+  const piezaN = (golpes) => `plantilla: carrusel-humor\nencabezado: "x"\nslides:\n  - {tipo: portada, titulo: a, fotos: [${foto()}]}\n${golpe.repeat(golpes)}  - {tipo: cierre, punchline: "b", fotos: [${foto()}]}\n`;
+  assert.deepEqual(validarPieza(pieza('h3', piezaN(1))).errores, []);
+  assert.equal(validarPieza(pieza('h3', piezaN(1))).plan.slides.length, 3);
+  assert.deepEqual(validarPieza(pieza('h6', piezaN(4))).errores, []);
+  assert.equal(validarPieza(pieza('h6', piezaN(4))).plan.slides.length, 6);
+  assert.deepEqual(validarPieza(pieza('h2', piezaN(0))).errores, []);
+  assert.match(errores(piezaN(9), 'h11'), /acepta de 2 a 10 slides/);
+  assert.match(errores(`plantilla: carrusel-humor\nencabezado: x\nslides:\n  - {tipo: portada, titulo: a, fotos: [${foto()}]}\n`, 'h1'), /acepta de 2 a 10 slides/);
+});
+
+test('el cierre de humor solo pinta el sitio si la pieza lo escribe', () => {
+  const aprobado = validarPieza(EJ_HUMOR).plan;
+  assert.equal(htmlSlide(aprobado, aprobado.slides.at(-1)).includes('bujiaprojectmusic.com'), false);
+  const excusas = validarPieza(EJ_EXCUSAS).plan;
+  assert.equal(excusas.slides.length, 5);
+  assert.ok(htmlSlide(excusas, excusas.slides.at(-1)).includes(MARCA.contacto.sitio));
+});
+
+test('carrusel-informativo pide de 3 a 10 y el cierre trae el contacto', () => {
+  const uno = `  - {tipo: portada, titulo: "Hola", bajada: "Sin foto."}\n  - {tipo: cierre, titulo: "Escribe"}\n`;
+  assert.match(errores(`plantilla: carrusel-informativo\nslides:\n${uno}`), /acepta de 3 a 10 slides/);
+  const r = validarPieza(pieza('info3', `plantilla: carrusel-informativo\nslides:\n  - {tipo: portada, titulo: "Hola", bajada: "Sin foto, fondo de la marca."}\n  - {tipo: paso, numero: "1", titulo: "Una idea", texto: "El texto ocupa el slide."}\n  - {tipo: cierre, titulo: "Escribe"}\n`));
+  assert.deepEqual(r.errores, []);
+  const html = htmlSlide(r.plan, r.plan.slides[2]);
+  assert.ok(html.includes(MARCA.contacto.whatsapp));
+  assert.ok(html.includes(MARCA.contacto.sitio));
+  assert.ok(html.includes(MARCA.contacto.direccion));
+});
+
 test('aviso admite un solo slide', () => {
   const s = `  - {tipo: aviso, titulo: a, dato: b}\n`;
   assert.match(errores(`plantilla: aviso\nslides:\n${s}${s}`), /acepta de 1 a 1 slides/);
@@ -184,7 +217,7 @@ const HEX = /#[0-9a-fA-F]{3,8}\b/g;
 test('el HTML renderizado no trae HEX fuera de brand.yaml ni degradados, sombras o efectos', () => {
   const permitidos = new Set((fs.readFileSync(path.join(RAIZ, 'brand.yaml'), 'utf8').match(HEX) || []).map((h) => h.toUpperCase()));
   assert.ok(permitidos.has('#F85050') && permitidos.has('#FF5757'));
-  for (const f of [EJ_HUMOR, EJ_AVISO]) {
+  for (const f of [EJ_HUMOR, EJ_EXCUSAS, EJ_INFO, EJ_AVISO]) {
     const { plan } = validarPieza(f);
     for (const s of plan.slides) {
       const html = htmlSlide(plan, s);
@@ -225,6 +258,30 @@ test('render real del carrusel de ejemplo: 4 JPG de 1080 x 1350 y caption copiad
     assert.ok(buf.length > 20_000, 'el JPG no debería estar vacío');
   }
   assert.equal(fs.readFileSync(path.join(salida, 'caption.txt'), 'utf8'), fs.readFileSync(CAPTION_APROBADO, 'utf8'));
+});
+
+test('render real de los planes de muestra: humor de 5 slides e informativo de 7', async () => {
+  for (const [nombre, archivo, n] of [['excusas', EJ_EXCUSAS, 5], ['ajuste', EJ_INFO, 7]]) {
+    const { plan } = validarPieza(archivo);
+    const salida = path.join(tmp, nombre);
+    const r = await renderizar(plan, salida);
+    assert.deepEqual(r.errores, [], nombre);
+    for (let i = 1; i <= n; i++) {
+      assert.deepEqual(dimensionesJpeg(fs.readFileSync(path.join(salida, `slide-${i}.jpg`))), { ancho: 1080, alto: 1350 });
+    }
+    assert.equal(fs.existsSync(path.join(salida, `slide-${n + 1}.jpg`)), false);
+    assert.ok(fs.readFileSync(path.join(salida, 'caption.txt'), 'utf8').includes('@bujiaprojectmusic'));
+  }
+});
+
+test('render real del informativo sin fotos: fondo de la marca', async () => {
+  const plan = validarPieza(pieza('info-sin-foto', `plantilla: carrusel-informativo\nslides:\n  - {tipo: portada, titulo: "Hola", bajada: "Sin foto, fondo de la marca."}\n  - {tipo: idea, etiqueta: "Tip", titulo: "Una idea", texto: "El bloque de texto se lee solo."}\n  - {tipo: cierre, titulo: "Escribe"}\n`)).plan;
+  const salida = path.join(tmp, 'info-sin-foto');
+  const r = await renderizar(plan, salida);
+  assert.deepEqual(r.errores, []);
+  for (const n of [1, 2, 3]) {
+    assert.deepEqual(dimensionesJpeg(fs.readFileSync(path.join(salida, `slide-${n}.jpg`))), { ancho: 1080, alto: 1350 });
+  }
 });
 
 test('render real del aviso, con y sin foto', async () => {
