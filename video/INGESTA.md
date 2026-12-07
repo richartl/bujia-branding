@@ -37,7 +37,7 @@ Si `icloudpd` no está en esa computadora, o la sesión no responde, dilo y dete
 
 ### 4. Destino
 
-Antes de crear la carpeta o de subir, cumple el [paso 0](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music): el conector de Google Drive tiene que ser la cuenta **bujiaprojectmusic@gmail.com**. Si no está, pídele a Ricardo que la conecte y detente la corrida.
+Antes de crear la carpeta o de subir, cumple el [paso 0](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music): el conector de Google Drive tiene que abrir Entrada por id y la carpeta tiene que ser de **bujiaprojectmusic@gmail.com**. Si no llega, pídele a Ricardo que la comparta o conecte esa cuenta y detente la corrida.
 
 El destino es Bujia Video > Entrada, id `1rck2vxd_SO0b_HgzHoL8ORd3X3Mp53NZ`:
 

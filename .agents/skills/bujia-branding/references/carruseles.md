@@ -31,10 +31,14 @@ Cuatro slides de 1080 × 1350 px.
 
 - Encabezado: «POR QUÉ TRAER TU INSTRUMENTO A BUJÍA TE HACE MÁS GUAPO/A:». El [logo ovalado](../../../../masters/logo/bujia-oval-logo-v1.0.0-red-cream.png) va arriba a la derecha. En la portada el título puede ocupar el slide y el logo ir abajo, como en el ejemplo aprobado.
 - Slides de chiste: dos paneles. Cada panel junta un recuadro de texto y una foto. Marcos coral `#F85050` y verde jade `#48C283`, fondo negro, borde exterior amarillo `#F8C418`.
-- Tipografía de los textos compuestos: Anton. Texto crema `#FFF2D5`, con lo que se destaca en amarillo `#F8C418`.
+- Tipografía de los textos compuestos: Londrina Solid Black, la fuente oficial de titulares; el dato chico va en Courier Prime. Texto crema `#FFF2D5`, con lo que se destaca en amarillo `#F8C418`. El carrusel del 2026-12-04 se hizo con Anton, antes de fijar las [fuentes oficiales](../../../../identity/typography.md#fuentes-oficiales), y se queda así.
 - Último slide: el punchline y el llamado en amarillo, fotos reales del equipo en el taller, «AGENDA POR WHATSAPP 56 1862 2447», Abasolo 105, Col. del Carmen, Texcoco, `@bujiaprojectmusic` y el logo ovalado.
 
-Esos HEX son los de esta pieza. El jade coincide con la [paleta de la jirafa](../../../../identity/colors.md#jirafa-en-el-taller). El coral, el amarillo y el crema de los carruseles están en [colores](../../../../identity/colors.md#carrusel-te-hace-más-guapo). El logo no se redibuja: se compone el archivo maestro.
+Esos HEX son los de la [paleta oficial](../../../../identity/colors.md#paleta-oficial), que salió de esta pieza. El logo no se redibuja: se compone el archivo maestro.
+
+## Cómo se arma
+
+El texto, los marcos, los colores, las fuentes y el logo los compone la herramienta [social/herramientas](../../../../social/herramientas/README.md); no los dibujes con un generador de imágenes. Tú eliges las fotos reales y escribes un archivo de especificación (plantilla `carrusel-humor`, o `aviso` para un aviso del taller). Corre `validar` y luego `armar`, abre los JPG y revísalos como siempre antes de mostrárselos a Ricardo.
 
 ## Fotos del equipo
 

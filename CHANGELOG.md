@@ -1,14 +1,23 @@
 # Historial
 
+## Identidad
+
+- Ricardo confirmó el 2026-12-07 la paleta oficial (negro, crema, coral, amarillo y tres colores de apoyo) y las fuentes oficiales: Londrina Solid Black para titulares, Sedgwick Ave para el acento gestual y Courier Prime para datos. Quedaron en [identity/colors.md](identity/colors.md), [identity/typography.md](identity/typography.md) y, para scripts, en [brand.yaml](brand.yaml).
+- Los carruseles y los subtítulos de video pasan a la paleta y las fuentes oficiales. El carrusel ya aprobado conserva Anton.
+- Los rótulos del logo ovalado y de los wordmarks quedaron registrados como dibujados a mano. Se midieron los colores del logo maestro.
+
 ## Carruseles
 
 - Se registró el carrusel aprobado «Por qué traer tu instrumento a Bujía te hace más guapo/a» en [social/carruseles/2026-12-04-bujia-te-hace-mas-guapo](social/carruseles/2026-12-04-bujia-te-hace-mas-guapo/README.md). Sigue pendiente de publicar.
 - La skill de branding ahora tiene las reglas de carruseles de humor: fotos reales, sin stickers ni jirafa salvo pedido, y publicación en Instagram solo con el visto bueno de Ricardo.
+- Se añadió [social/herramientas](social/herramientas/README.md): un comando que arma carruseles de humor y avisos del taller (JPG de 1080 × 1350) a partir de un archivo de especificación, con las fuentes, los colores y el logo de [brand.yaml](brand.yaml). Las fotos siguen siendo reales y las elige el agente. Trae las plantillas `carrusel-humor` y `aviso` en [social/plantillas](social/plantillas/carrusel-humor/ejemplo/pieza.yaml), las fuentes oficiales en [identity/fonts](identity/fonts) y la clave `contacto` en `brand.yaml`.
 
 ## Videos cortos
 
 - Se documentó la ingesta de clips en [video/INGESTA.md](video/INGESTA.md). Ricardo graba al álbum «Bujia», el iPhone sube a iCloud y el asistente copia a Entrada solo cuando él lo pide.
+- El paso 0 de video ahora comprueba las carpetas por id y por dueño, no por cuenta conectada: sirve el Drive del taller o una cuenta con Entrada y Salida compartidas. Entrada se llama hoy `00 Entrada`.
 - Se añadió la skill de video, las directrices y las plantillas para producir videos de redes a partir de clips de iPhone.
+- Se añadió [video/herramientas](video/herramientas/README.md): un script de línea de comandos que analiza los clips, propone una lista de cortes y arma el video vertical con el cierre del logo. La lista de cortes manda.
 - Las carpetas quedan fijas en el Drive de bujiaprojectmusic@gmail.com: Bujia Video, Entrada y Salida. El agente comprueba ese Drive antes de empezar y publica solo con el visto bueno de Ricardo.
 
 ## Ayudantes de generación

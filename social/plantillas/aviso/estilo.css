@@ -1,0 +1,20 @@
+/* Aviso de taller: columna de bloques planos. Los colores vienen de brand.yaml por variables CSS. */
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--fondo);padding:62px 62px 56px;display:flex;flex-direction:column;gap:20px}
+.slide::after{content:"";position:absolute;inset:18px;border:14px solid var(--acento-secundario);border-radius:12px;pointer-events:none;z-index:20}
+.t{font-family:var(--fuente-titular);font-weight:900;text-transform:uppercase;line-height:.94;text-align:center;word-spacing:.06em;text-wrap:balance}
+.cabeza{flex:0 0 112px;display:flex;justify-content:space-between;align-items:center}
+.etiqueta{width:380px;height:104px;background:var(--acento-principal);color:var(--fondo);transform:rotate(-2.5deg);justify-content:center;padding:0 18px;border:5px solid var(--fondo);outline:5px solid var(--acento-principal);font-size:78px}
+.etiqueta .t{font-family:var(--fuente-gestual);font-weight:400;line-height:1.1;white-space:nowrap}
+.cabeza .logo-pos{width:236px}
+.titulo{flex:1 1 0;min-height:0;font-size:210px;color:var(--texto)}
+.marco-foto{flex:0 0 380px;background:var(--marco);padding:12px;border-radius:8px;overflow:hidden}
+.foto-caja{width:100%;height:100%;overflow:hidden;border:6px solid var(--fondo);border-radius:6px;transform:rotate(-.8deg) scale(1.02)}
+.texto{flex:0 0 112px;font-size:38px;color:var(--texto);padding:0 10px}
+.texto .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;line-height:1.2}
+.dato{flex:0 0 176px;background:var(--acento-secundario);color:var(--fondo);font-size:110px;padding:0 24px;border-radius:8px;transform:rotate(1.2deg)}
+.pie{flex:0 0 84px;display:flex;gap:16px;align-items:center;background:var(--acento-principal);color:var(--fondo);border-radius:8px;padding:0 22px}
+.pie [data-ajusta]{height:60px;font-size:36px}
+.pie .wa{flex:1 1 55%}
+.pie .cta{flex:1 1 45%}
+.pie .t{font-family:var(--fuente-datos);font-weight:700;text-transform:none;line-height:1.1;text-align:left}
+.pie .cta .t{text-align:right}

@@ -1,0 +1,11 @@
+# Aviso de cierre por vacaciones, con foto en recuadro. Quita «foto» para la variante sin foto.
+# WhatsApp y cuenta salen de brand.yaml (contacto) si no los escribes.
+plantilla: aviso
+slides:
+  - tipo: aviso
+    etiqueta: "Aviso"
+    titulo: "Cerramos por *vacaciones*"
+    texto: "Los trabajos pendientes salen antes del cierre. Regresamos a afinar."
+    dato: "Del 22 de dic al 5 de ene"
+    foto: {ruta: fotos/horizontal.jpg, enfoque: centro}
+    marco: jade

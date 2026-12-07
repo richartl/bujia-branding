@@ -25,7 +25,7 @@ Para cualquier diseño de fachada, consulta la [regla de fachada actual](../../.
 
 ## Carruseles
 
-Para un carrusel de Instagram sigue [references/carruseles.md](references/carruseles.md). Fotos reales, sin stickers ni jirafa salvo que Ricardo los pida, el chiste en la propia foto, y publicación solo con su visto bueno sobre la vista previa final.
+Para un carrusel de Instagram sigue [references/carruseles.md](references/carruseles.md). Fotos reales, sin stickers ni jirafa salvo que Ricardo los pida, el chiste en la propia foto, y publicación solo con su visto bueno sobre la vista previa final. Para armar los slides (y los avisos del taller) con las fuentes, los colores y el logo exactos, usa la [herramienta de piezas de redes](../../../social/herramientas/README.md).
 
 ## Ayudantes de generación e ilustración
 
@@ -42,7 +42,7 @@ El protocolo de edición manda: elige la modalidad y el método menos invasivo. 
 
 Pasa referencias visuales reales, no solo una descripción. El repositorio es privado: no trates sus URLs internas como públicas. Sube cada imagen necesaria con `request_upload_url` y entrega esa URL a la herramienta.
 
-Respeta el orden de prioridad de la [guía visual](../../../BRAND_GUIDELINES.md). Prefiere ilustraciones humanas originales y maestras aprobadas. Los colores salen de [identity/colors.md](../../../identity/colors.md) y del logo maestro; no inventes códigos HEX.
+Respeta el orden de prioridad de la [guía visual](../../../BRAND_GUIDELINES.md). Prefiere ilustraciones humanas originales y maestras aprobadas. Los colores salen de [identity/colors.md](../../../identity/colors.md) y del logo maestro; no inventes códigos HEX. Una pieza nueva sin maestra de origen usa la [paleta oficial](../../../identity/colors.md#paleta-oficial) y las [fuentes oficiales](../../../identity/typography.md#fuentes-oficiales); los mismos valores están en [brand.yaml](../../../brand.yaml).
 
 Si ya hay un `style_id` de Recraft registrado para las referencias del encargo, úsalo en `input_style_id` y omite `input_style`. Si no, propone al propietario las imágenes fuente (de 1 a 5) y el nombre, crea el estilo con `create_style` —es gratuito, pero queda en su cuenta— y anota el `style_id` en la ficha, junto con el modelo. Prefiere un modelo Recraft; los modelos externos del conector no admiten estilos personalizados.
 

@@ -6,7 +6,7 @@ Bujía es un taller de guitarras y bajos en Texcoco. El video se ve grabado ahí
 
 ## Drive
 
-Cuenta de Google Drive: **bujiaprojectmusic@gmail.com** (Bujia Project Music). No se usa otra. Antes de hacer un video, conecta esa cuenta.
+Las carpetas son de **bujiaprojectmusic@gmail.com** (Bujia Project Music). No se usan carpetas de otro Drive. Antes de hacer un video, conecta esa cuenta o una con la que estén compartidas como editor.
 
 | Carpeta | Id | Enlace |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ Ejemplo: `2026-12-05 - reseña-pedal-fuzz`.
 
 El agente crea esa carpeta y le manda el enlace a Ricardo. Ricardo agrega los clips al álbum de Fotos «Bujia»; el paso a Entrada está en [INGESTA.md](INGESTA.md). Todos los videos de la carpeta se pueden usar. Los clips pesados no entran al repositorio de GitHub. Aquí solo viven reglas, plantillas y activos chicos (intro, cierre, sticker, textura) en [activos](activos/).
 
-Antes de cualquier trabajo de video, el agente comprueba que tiene conectado el Drive de bujiaprojectmusic@gmail.com, con permiso de buscar, crear carpetas, leer y subir. Si no está, le pide a Ricardo que conecte esa cuenta y se detiene. El detalle está en la [skill](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music).
+Antes de cualquier trabajo de video, el agente comprueba que su conector de Drive abre Entrada y Salida por id, que son de bujiaprojectmusic@gmail.com, y que puede buscar, crear carpetas, leer y subir. Si no, le pide a Ricardo que comparta la carpeta o conecte esa cuenta y se detiene. El detalle está en la [skill](../.agents/skills/bujia-video/SKILL.md#paso-0-drive-de-bujía-project-music).
 
 ## Antes de grabar
 
@@ -56,7 +56,7 @@ Se usan los recursos que ya están en el repositorio:
 
 - El [logo ovalado maestro](../masters/logo/bujia-oval-logo-v1.0.0-red-cream.md), al cierre, sobre negro o crema.
 - La jirafa del taller, la de la [ilustración humana](../drafts/scenes/giraffe-workshop-illustration-v1.0.0-sound-loud-set-proud.md) y las versiones del [catálogo](../CATALOG.md#personajes). Ricardo la nombra como la jirafa mecánica punk del taller. El video usa ese dibujo, no uno nuevo.
-- Las paletas de [identity/colors.md](../identity/colors.md). Para subtítulos: texto crema `#FFF2D5`, palabra clave en amarillo `#E2D344` o rojo `#BC3134`. Sobre un fondo claro, texto negro `#000000`.
+- Las paletas de [identity/colors.md](../identity/colors.md). Para subtítulos: texto crema `#FFF2D5`, palabra clave en amarillo `#F8C418` o coral `#F85050`, de la paleta oficial. Sobre un fondo claro, texto negro `#000000`.
 - La rotulación descrita en [identity/typography.md](../identity/typography.md). Los archivos de fuente siguen por confirmar. Si el editor no tiene esa letra, se elige la menos corporativa y se anota en la ficha.
 - Texturas de stencil, cartel, fotocopia y cinta, tomadas de las referencias del repositorio (paredes de stickers en [references/punk](../references/punk/), serigrafía y fanzine de la [guía visual](../BRAND_GUIDELINES.md)). No se genera una textura nueva para tapar el video.
 

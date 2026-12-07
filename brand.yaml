@@ -1,0 +1,66 @@
+# Identidad de Bujía Project Music en formato legible por máquina.
+# La explicación y la evidencia de cada valor están en identity/ y BRAND_GUIDELINES.md.
+# Si un valor cambia aquí, cambia también el archivo de identity/ que lo documenta.
+version: 1.0.0
+confirmado_por: Ricardo
+confirmado_el: 2026-12-07
+
+marca:
+  nombre: Bujía Project Music
+  cuenta: "@bujiaprojectmusic"
+  lema: Sound Loud, Set Proud
+
+paleta:
+  nombre: Oficial
+  origen: carrusel «te hace más guapo» (propuesta P-B)
+  base:
+    fondo: "#000000"             # negro
+    texto: "#FFF2D5"             # crema
+    acento_principal: "#F85050"  # coral
+    acento_secundario: "#F8C418" # amarillo
+  apoyo:
+    verde_jade: "#48C283"
+    azul_grisaceo: "#6386A7"
+    azul_carbon: "#252A38"
+  parejas_legibles:              # texto sobre fondo, contraste WCAG 2.1
+    - {texto: "#FFF2D5", fondo: "#000000", contraste: 18.9}
+    - {texto: "#F85050", fondo: "#000000", contraste: 6.3}
+    - {texto: "#F8C418", fondo: "#000000", contraste: 12.9}
+    - {texto: "#000000", fondo: "#F85050", contraste: 6.3}
+    - {texto: "#000000", fondo: "#F8C418", contraste: 12.9}
+  paletas_por_pieza: identity/colors.md   # jirafa en el taller, fachada
+
+logo:
+  archivo: masters/logo/bujia-oval-logo-v1.0.0-red-cream.png
+  rotulo: dibujado a mano            # no es una fuente; se usa como imagen
+  colores_propios: {rojo: "#FF5757", crema: "#FFFFCC"}  # medidos del PNG; no se sustituyen por la paleta
+  reglas:
+    - no redibujar ni pasar por un generador
+    - no recolorear
+
+tipografia:
+  licencia: SIL Open Font License 1.1 (Google Fonts)
+  titular:
+    familia: Londrina Solid
+    peso: 900
+    paquete: "@fontsource/londrina-solid"
+  gestual:
+    familia: Sedgwick Ave
+    peso: 400
+    paquete: "@fontsource/sedgwick-ave"
+  datos:
+    familia: Courier Prime
+    pesos: [400, 700]
+    paquete: "@fontsource/courier-prime"
+  rotulos_dibujados:                 # arte, no fuentes
+    - masters/logo/bujia-oval-logo-v1.0.0-red-cream.png
+    - approved/sticker-wordmarks.md
+
+formatos:
+  carrusel_instagram: {ancho: 1080, alto: 1350, archivo: jpg}
+  video_vertical: {ancho: 1080, alto: 1920, segundos_objetivo: 60, segundos_maximo: 180}
+
+contacto:                            # datos fijos del taller; las plantillas de social/plantillas los toman de aquí
+  whatsapp: "56 1862 2447"
+  direccion: "Abasolo 105, Col. del Carmen, Texcoco"
+  instagram: "@bujiaprojectmusic"

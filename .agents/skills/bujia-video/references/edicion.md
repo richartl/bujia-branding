@@ -46,9 +46,9 @@ Van quemados en el video, animados y legibles en un celular con el brillo del ta
 
 - Tamaño para leerse sin pausar. Palabras sueltas o frases cortas, al ritmo de la voz.
 - Banda inferior, por encima de los botones del reel. Si la cara o la pieza ocupan esa banda, pásalos al centro y dilo.
-- Color de texto: crema `#FFF2D5`. Palabra clave: amarillo `#E2D344` o rojo `#BC3134`, tomados de la paleta [Jirafa en el taller](../../../../identity/colors.md#jirafa-en-el-taller). Sobre un fondo claro del propio video, el texto puede ir en negro `#000000`. No inventes otros HEX.
+- Color de texto: crema `#FFF2D5`. Palabra clave: amarillo `#F8C418` o coral `#F85050`, tomados de la [paleta oficial](../../../../identity/colors.md#paleta-oficial). Sobre un fondo claro del propio video, el texto puede ir en negro `#000000`. No inventes otros HEX.
 - Mayúsculas sostenidas, apagadas. La primera letra de cada frase puede ir en mayúscula para que se lea. Esto es el subtítulo, no el caption.
-- Tipografía: la rotulación del taller descrita en [identity/typography.md](../../../../identity/typography.md) y en los [wordmarks](../../../../approved/sticker-wordmarks.md). Si el editor solo ofrece fuentes genéricas, elige la menos corporativa, anótala en la ficha y no la presentes como la fuente oficial. Los nombres de las familias siguen por confirmar.
+- Tipografía: Londrina Solid Black, la fuente de titulares de las [fuentes oficiales](../../../../identity/typography.md#fuentes-oficiales). Si el editor no deja cargarla, elige la menos corporativa de las que ofrezca, anótala en la ficha y no la presentes como la fuente oficial.
 
 Un corrector automático de español se revisa contra lo que Ricardo dijo. Un término de taller (docerola, cejuela, traste, fuzz) se escribe como él lo dice.
 

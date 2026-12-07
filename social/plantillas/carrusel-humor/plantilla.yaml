@@ -1,0 +1,50 @@
+nombre: carrusel-humor
+descripcion: Carrusel de humor para Instagram. Fondo negro, borde amarillo, paneles con marco de color y fotos reales. Estructura aprobada en references/carruseles.md.
+ancho: 1080
+alto: 1350
+min_slides: 2
+max_slides: 10
+estilo: estilo.css
+campos:
+  encabezado: {tipo: rico, descripcion: "Encabezado del carrusel, arriba a la izquierda de los slides de chiste. Ejemplo: Por qué traer tu instrumento a Bujía te hace más guapo/a:"}
+tipos:
+  portada:
+    descripcion: Título grande, de 1 a 3 fotos y el logo abajo.
+    archivo: portada.html
+    campos:
+      titulo: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      fotos: {tipo: fotos, requerido: true, min: 1, max: 3}
+  chiste-dos-paneles:
+    descripcion: Encabezado y logo arriba; dos paneles, cada uno con recuadro de texto y foto. El segundo panel lleva la foto a la izquierda.
+    archivo: chiste-dos-paneles.html
+    globales: [encabezado]
+    campos:
+      paneles:
+        tipo: lista
+        requerido: true
+        min: 2
+        max: 2
+        campos:
+          texto: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+          foto: {tipo: foto, requerido: true, descripcion: "La foto hace el chiste; ruta o {ruta, enfoque}"}
+          marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: [coral, jade]}
+          rotulo: {tipo: texto, max: 12, descripcion: "Rótulo manuscrito sobre la foto, p. ej. BZZZZ!"}
+  chiste-una-foto:
+    descripcion: Una foto grande con un solo recuadro de texto encima de su borde inferior.
+    archivo: chiste-una-foto.html
+    globales: [encabezado]
+    campos:
+      texto: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      foto: {tipo: foto, requerido: true}
+      marco: {tipo: marco, opciones: [coral, jade, amarillo, azul], por_defecto: jade}
+      rotulo: {tipo: texto, max: 12, descripcion: "Rótulo manuscrito sobre la foto"}
+  cierre:
+    descripcion: Punchline, fotos del equipo, llamado, WhatsApp, dirección, cuenta y logo. Los datos de contacto salen de brand.yaml.
+    archivo: cierre.html
+    campos:
+      punchline: {tipo: rico, requerido: true, descripcion: "Usa *palabra* para resaltar en amarillo"}
+      fotos: {tipo: fotos, requerido: true, min: 1, max: 3}
+      llamado: {tipo: texto, por_defecto: "Agenda por WhatsApp"}
+      whatsapp: {tipo: texto, por_defecto: {contacto: whatsapp}}
+      direccion: {tipo: texto, por_defecto: {contacto: direccion}}
+      cuenta: {tipo: texto, por_defecto: {contacto: instagram}}
